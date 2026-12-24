@@ -1,0 +1,15 @@
+Public-domain dedication for the 12dicts word lists by Alan Beale
+
+From the README of the Alt12Dicts package (sources/12dicts/README in this repository),
+which contains 2of12id.txt:
+
+    All of these files have been explicitly placed in the Public Domain by
+    Alan Beale.
+
+From the Readme of the official 12dicts 6.0.2 package (http://wordlist.aspell.net/12dicts-readme/):
+
+    The 12dicts lists were compiled by Alan Beale. I explicitly release them to the public
+    domain, but request acknowledgment of their use. (Actually, the dependency of the
+    2of12inf list and the 2+2+3 lists on AGID prevents their release into the public domain.
+    However, I do not impose any additional requirements on their use beyond those imposed
+    by AGID and its sources, as described in agid.txt.)

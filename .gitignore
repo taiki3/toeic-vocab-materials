@@ -1,0 +1,4 @@
+# Large upstream files fetched on demand by tools/fetch_sources.py --include-large
+/downloads/
+__pycache__/
+*.part

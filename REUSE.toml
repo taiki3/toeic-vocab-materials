@@ -1,0 +1,147 @@
+# このファイルは tools/build_docs.py が sources.json から生成します。直接編集しないでください。
+# REUSE (https://reuse.software) annotations: which licence covers which path.
+version = 1
+
+[[annotations]]
+path = ["README.md", "ATTRIBUTION.md", "REUSE.toml", "sources.json", ".gitignore", ".gitattributes", "docs/**", "sources/*/SOURCE.md"]
+SPDX-FileCopyrightText = "toeic-vocab-materials contributors"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = ["sources/ngsl-tsl/TSL_1.2_stats.csv", "sources/ngsl-tsl/TSL_1.2_alphabetized_description.txt", "sources/ngsl-tsl/TSL_1.2_lemmatized_for_teaching.csv", "sources/ngsl-tsl/TSL_1.2_lemmatized_for_research.csv"]
+precedence = "override"
+SPDX-FileCopyrightText = "Charles Browne and Brent Culligan"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["sources/ngsl/NGSL_1.2_stats.csv", "sources/ngsl/NGSL_1.2_alphabetized_description.txt", "sources/ngsl/NGSL_1.2_lemmatized_for_teaching.csv", "sources/ngsl/NGSL_1.2_lemmatized_for_research.csv", "sources/ngsl/SUP_lemmatized.csv"]
+precedence = "override"
+SPDX-FileCopyrightText = "Charles Browne, Brent Culligan and Joseph Phillips"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["sources/ngsl-bsl/BSL_1.20_stats.csv", "sources/ngsl-bsl/BSL_1.20_alphabetized_description.txt", "sources/ngsl-bsl/BSL_1.20_lemmatized_for_teaching.csv", "sources/ngsl-bsl/BSL_1.20_lemmatized_for_research.csv"]
+precedence = "override"
+SPDX-FileCopyrightText = "Charles Browne and Brent Culligan"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["sources/ngsl-nawl/NAWL_1.2_stats.csv", "sources/ngsl-nawl/NAWL_1.2_alphabetized_description.txt", "sources/ngsl-nawl/NAWL_1.2_lemmatized_for_teaching.csv", "sources/ngsl-nawl/NAWL_1.2_lemmatized_for_research.csv"]
+precedence = "override"
+SPDX-FileCopyrightText = "Charles Browne, Brent Culligan and Joseph Phillips"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["sources/ngsl-spoken/NGSL-Spoken_1.2_stats.csv", "sources/ngsl-spoken/NGSL-Spoken_1.2_alphabetized_description.txt", "sources/ngsl-spoken/NGSL-Spoken_1.2_lemmatized_for_teaching.csv", "sources/ngsl-spoken/NGSL-Spoken_1.2_lemmatized_for_research.csv"]
+precedence = "override"
+SPDX-FileCopyrightText = "Charles Browne and Brent Culligan"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["sources/ngsl-gr/NGSL-GR_rank.csv"]
+precedence = "override"
+SPDX-FileCopyrightText = "Charles Browne and Brent Culligan"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["sources/detent-tsl-ja/tsl.csv", "sources/detent-tsl-ja/LICENSE", "sources/detent-tsl-ja/README.md", "sources/detent-tsl-ja/process/GEN_SPEC.md", "sources/detent-tsl-ja/process/VERIFY_SPEC.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "wagyu17; word list by Charles Browne and Brent Culligan"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["sources/ngsl-tsl-flashcards/ngsl_tsl_flashcards.csv", "sources/ngsl-tsl-flashcards/coverage_report.json", "sources/ngsl-tsl-flashcards/LICENSE", "sources/ngsl-tsl-flashcards/README.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "masahisa-yamamoto; word lists by Charles Browne, Brent Culligan and Joseph Phillips"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["sources/phrase-ledger-toeic-words/words.csv", "sources/phrase-ledger-toeic-words/ATTRIBUTION.txt", "sources/phrase-ledger-toeic-words/LICENSE.txt", "sources/phrase-ledger-toeic-words/README.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "Zifu Digital; word lists by Charles Browne, Brent Culligan and Joseph Phillips"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["sources/wnja/wnja-2.1.tar.xz", "sources/wnja/license.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "2009-2011 NICT, 2012-2015 Francis Bond, 2016-2017 Francis Bond and Takayuki Kuribayashi, 2018-2020 Francis Bond, 2021-2026 Francis Bond and Takayuki Kuribayashi"
+SPDX-License-Identifier = "LicenseRef-Japanese-WordNet"
+
+[[annotations]]
+path = ["sources/freedict-eng-jpn/freedict-eng-jpn-2026.12.07.src.tar.xz"]
+precedence = "override"
+SPDX-FileCopyrightText = "2002-2026 Wiktionary contributors; 2014-2026 Karl Bartel (WikDict)"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["sources/jec-basic-sentences/JEC_basic_sentence_v1-3.zip"]
+precedence = "override"
+SPDX-FileCopyrightText = "Kurohashi-Kawahara Laboratory, Kyoto University (Japanese); MASTAR Project Multilingual Translation Laboratory, NICT (English and Chinese)"
+SPDX-License-Identifier = "CC-BY-3.0"
+
+[[annotations]]
+path = ["sources/onet/task_statements.csv", "sources/onet/occupation_data.csv"]
+precedence = "override"
+SPDX-FileCopyrightText = "U.S. Department of Labor, Employment and Training Administration"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["sources/plainlanguage-gov/use-simple-words-phrases.md", "sources/plainlanguage-gov/LICENSE.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "U.S. General Services Administration (public domain)"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["sources/dante/README.md", "sources/dante/LICENSE", "sources/dante/CITATION.cff"]
+precedence = "override"
+SPDX-FileCopyrightText = "Foras na Gaeilge"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["sources/wordfreq/large_en.msgpack.gz"]
+precedence = "override"
+SPDX-FileCopyrightText = "Robyn Speer"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["sources/wordfreq/NOTICE.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "Robyn Speer"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["sources/octanove-c1c2/octanove-vocabulary-profile-c1c2-1.0.csv", "sources/octanove-c1c2/README.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "Octanove Labs"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["sources/word-complexity-lexicon/lexicon.tsv", "sources/word-complexity-lexicon/README.txt", "sources/word-complexity-lexicon/LICENSE"]
+precedence = "override"
+SPDX-FileCopyrightText = "2024 Mounica Maddela"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["sources/cmudict/cmudict.dict", "sources/cmudict/LICENSE", "sources/cmudict/README", "sources/cmudict/cmudict.phones", "sources/cmudict/cmudict.symbols"]
+precedence = "override"
+SPDX-FileCopyrightText = "1993-2015 Carnegie Mellon University"
+SPDX-License-Identifier = "BSD-2-Clause"
+
+[[annotations]]
+path = ["sources/britfone/britfone.main.3.0.1.csv", "sources/britfone/LICENSE.txt", "sources/britfone/README.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "2017 Jose Llarena"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["sources/agid-varcon/agid/infl.txt", "sources/agid-varcon/agid/README", "sources/agid-varcon/varcon/varcon.txt", "sources/agid-varcon/varcon/README"]
+precedence = "override"
+SPDX-FileCopyrightText = "2000-2016 Kevin Atkinson (AGID); 2000-2020 Kevin Atkinson and Benjamin Titze (VarCon)"
+SPDX-License-Identifier = "LicenseRef-Atkinson-wordlist"
+
+[[annotations]]
+path = ["sources/12dicts/2of12id.txt", "sources/12dicts/README"]
+precedence = "override"
+SPDX-FileCopyrightText = "Alan Beale (released to the public domain)"
+SPDX-License-Identifier = "LicenseRef-12dicts-PublicDomain"
+

@@ -1,0 +1,2106 @@
+{
+  "schema_version": 1,
+  "retrieved": "2026-12-24",
+  "sources": [
+    {
+      "id": "ngsl-tsl",
+      "category": "wordlist",
+      "tier": "B",
+      "role": "core",
+      "title": "TOEIC Service List (TSL) 1.2",
+      "authors": "Charles Browne, Brent Culligan",
+      "homepage": "https://www.newgeneralservicelist.com/toeic-service-list",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0",
+      "copyright": "Charles Browne and Brent Culligan",
+      "license_evidence": {
+        "quote": "TOEIC Service List by Browne, C. and Culligan, B., is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License. Permissions beyond the scope of this license may be available at www.charlie-browne.com",
+        "url": "https://www.newgeneralservicelist.com/toeic-service-list"
+      },
+      "summary_ja": "TOEIC 対策教材 約150万語のコーパスから抽出した、NGSL に含まれない TOEIC 特有の 1,250 語。コーパス内の頻度順位つき。公式ページによれば NGSL の 2,809 語と合わせて TOEIC の語彙の 98.5% をカバーする。",
+      "attribution": "TOEIC Service List (TSL) 1.2 by Charles Browne and Brent Culligan, https://www.newgeneralservicelist.com/toeic-service-list, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Unmodified.",
+      "notes_ja": [
+        "ライセンス表示は一覧ページに1か所あり、個々のファイルにはヘッダがない。出典を示すときは上の帰属表示を使う。",
+        "統計ファイルと語形ファイルは cp1252（Windows-1252）。café / entrée / résumé を含むので UTF-8 として読まない。説明つき一覧は UTF-8（BOM つき）。",
+        "SFI / U の値が `#N/A` の語が5つある（correctly, birthday, textbook, semester, ma'am）。順位と SFI の大小が逆転している箇所が36ある。",
+        "見出し語の表記が統計ファイルと語形ファイルで一部異なる（outdated / outdate、unauthorized / unauthorize）。",
+        "品詞・和訳は含まれない。NGSL 1.2 と重複する見出し語はない。BSL とは 575 語、NAWL とは 229 語が共通。",
+        "英英定義ファイル（`TSL_1.2_definitions.xlsx`）は同梱していない。検証で定義文の一部（抜き取り 97 件中 6 件）が市販の学習者用辞典の文言とほぼ一致し、CC 表示では第三者の文章までは許諾できないため。参照用に「要取得」としている。",
+        "題名に含まれる TOEIC は ETS の登録商標。このリストは ETS の承認・推奨を受けたものではない。"
+      ],
+      "files": [
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/643c876e097db81d6db2722c/1681688430425/TSL_1.2_stats.csv",
+          "path": "TSL_1.2_stats.csv",
+          "note": "見出し語, TSL 順位, SFI, U（100万語あたり頻度）。1,250 行。cp1252",
+          "sha256": "2259df25a1077b04067ef0c0e9e4c98b46c91e4d539741dfaceba88651ff486d",
+          "bytes": 32010
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/644e131e4a9322006209c72a/1682838302275/TSL_1.2_alphabetized_description.txt",
+          "path": "TSL_1.2_alphabetized_description.txt",
+          "note": "コーパスの説明（元にした教材の一覧）とアルファベット順の 1,250 語",
+          "sha256": "935b89bdad27755b91f5b1b49b755af3dd7ee60c50d7b899f36520691c88eea8",
+          "bytes": 20990
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/644e1430d814f32799bcfd20/1682838576154/TSL_1.2_lemmatized_for_teaching.csv",
+          "path": "TSL_1.2_lemmatized_for_teaching.csv",
+          "note": "見出し語と一般的な活用形（教材向け）。先頭4行は ## コメント。cp1252",
+          "sha256": "aca322f1e8b55c9c85e8b9f04ea384a2fcb069019e6e77fff3eb141ee2b67929",
+          "bytes": 31067
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/643c874e2718d44171605f3a/1681688398538/TSL_1.2_lemmatized_for_research.csv",
+          "path": "TSL_1.2_lemmatized_for_research.csv",
+          "note": "見出し語とあり得るすべての活用形（コーパス集計向け。実在しない形も含む）。cp1252",
+          "sha256": "466070128772a356e73135c7a49b6b179b7e4a3c0f5951ecc79f4f871c2b9db7",
+          "bytes": 37150
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/643c878a5fbd2c563d62a136/1681688458300/TSL_1.2_definitions.xlsx",
+          "path": "TSL_1.2_definitions.xlsx",
+          "note": "平易な英語による定義（1,246 行）。一部に市販辞典由来の文言があるため参照のみ",
+          "on_demand": true,
+          "sha256": "c218acb24db0734498a4e175205c96ebb4981bd30542029868d37b3c0a772e74",
+          "bytes": 59559
+        }
+      ]
+    },
+    {
+      "id": "ngsl",
+      "category": "wordlist",
+      "tier": "B",
+      "role": "core",
+      "title": "New General Service List (NGSL) 1.2",
+      "authors": "Charles Browne, Brent Culligan, Joseph Phillips",
+      "homepage": "https://www.newgeneralservicelist.com/new-general-service-list",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0",
+      "copyright": "Charles Browne, Brent Culligan and Joseph Phillips",
+      "license_evidence": {
+        "quote": "New General Service List by Browne, C., Culligan, B., and Phillips, J. is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License. Permissions beyond the scope of this license may be available at http://www.charlie-browne.com",
+        "url": "https://www.newgeneralservicelist.com/new-general-service-list"
+      },
+      "summary_ja": "一般英語の基本 2,809 語（Cambridge English Corpus の 2.73 億語から頻度で選定、2023年4月版）。TSL の土台になる層で、公式ページによれば単独で TOEIC の語彙の 94% をカバーする。頻度順位つき。",
+      "attribution": "New General Service List (NGSL) 1.2 by Charles Browne, Brent Culligan and Joseph Phillips, https://www.newgeneralservicelist.com/new-general-service-list, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Unmodified.",
+      "notes_ja": [
+        "統計ファイルには Excel 由来の表記崩れがある（true / false / i が `TRUE` / `FALSE` / `I`）。",
+        "教材向け語形ファイルには不規則変化の抜けがある（won が win でなく will の下にある、life に lives がない、basis に bases がない、bear に bore / borne がない）。found・left・mine・rose・wound などは2つの見出し語に属する。`sources/12dicts/` や `sources/agid-varcon/` で補える。",
+        "研究向け語形ファイルは機械生成の実在しない形（readed, costed など）を含むので、文中の語の照合には使わない。",
+        "`SUP_lemmatized.csv` は曜日・月・数詞など 52 語の補助リスト（頻度順位なし）。",
+        "英英定義ファイル（`NGSL_1.2_with_English_definitions.xlsx`）は同梱していない。検証で抜き取り 147 件中 13 件が市販の学習者用辞典とほぼ同文だったため、参照用の「要取得」としている。",
+        "`NGSL_with_SFI_31K.xlsx`（配布名は「NGSL+with+SFI (31K).xlsx」）は 31,240 語まで拡張した頻度表（分散・累積カバー率つき）。ページ単位のライセンス表示が及ぶと読めるが、リンク文言は「for research purposes」で、ファイル自体に表示がない。派生値を公開する前に作者へ確認するのが安全。",
+        "旧ドメイン newgeneralservicelist.org は現在プロジェクトと無関係。必ず .com から取得する。"
+      ],
+      "files": [
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/644e0be4ad7bae3d45b9e62a/1682836452194/NGSL_1.2_stats.csv",
+          "path": "NGSL_1.2_stats.csv",
+          "note": "見出し語, SFI 順位, SFI, 100万語あたり調整頻度（U）。2,809 行",
+          "sha256": "2098bab8955a120a9766c6282a51d7d578c6cb0a7d946600d2ffb73ba25a0b44",
+          "bytes": 62566
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/644e0bd98eabfa3b566ca510/1682836441532/NGSL_1.2_alphabetized_description.txt",
+          "path": "NGSL_1.2_alphabetized_description.txt",
+          "note": "コーパスの説明、1.01→1.2 の変更表、アルファベット順の 2,809 語",
+          "sha256": "8056a5252576ddc5a3c2e96b1422eb2bc7991bdc527ecb2e00181fadff51d9dc",
+          "bytes": 24546
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/66e83ec996b2ac4b2637bff9/1726496458266/NGSL_1.2_lemmatized_for_teaching.csv",
+          "path": "NGSL_1.2_lemmatized_for_teaching.csv",
+          "note": "見出し語と一般的な活用形（教材向け）",
+          "sha256": "b54e297244988237457e04f823aa8dca68e3d646938dc76d383e099f04cb7666",
+          "bytes": 73146
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/66e83ee8dc33447753c03f88/1726496489020/NGSL_1.2_lemmatized_for_research.csv",
+          "path": "NGSL_1.2_lemmatized_for_research.csv",
+          "note": "見出し語とあり得るすべての活用形（コーパス集計向け）",
+          "sha256": "d814f2a0a3c61479a2c5ad037661719a0cc6e7dbcde31f181b54f12d0f1e11a4",
+          "bytes": 89485
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/645f54375ad0ae7a76ba160a/1683969079955/SUP_lemmatized.csv",
+          "path": "SUP_lemmatized.csv",
+          "note": "補助語 52 語（曜日・月・数詞）と活用形。UTF-8（BOM つき）、ヘッダなし",
+          "sha256": "7bb4c76cbe43ae87240be4ac7ada370b9e1a0d9d631d8c4430138646965d03f6",
+          "bytes": 1631
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/643bd9a24b4f5f6d71091053/1681643938911/NGSL_1.2_with_English_definitions.xlsx",
+          "path": "NGSL_1.2_with_English_definitions.xlsx",
+          "note": "平易な英語による定義（2,809 行）。一部に市販辞典由来の文言があるため参照のみ",
+          "on_demand": true,
+          "sha256": "27f8bb4e0948719ffef01a42de0f9e01089b78a12bd576b480d5f14df5e3341c",
+          "bytes": 121077
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/643bd96d6b7b75042fe0f43b/1681643894991/NGSL%2Bwith%2BSFI+%2831K%29.xlsx",
+          "path": "NGSL_with_SFI_31K.xlsx",
+          "note": "31,240 語の頻度・分散・カバー率。ライセンスの及ぶ範囲が明示されていない",
+          "on_demand": true,
+          "sha256": "6d0da411fb88ee5577d11e72a368c717b9bce088590f6ae34e2d8d148afe6bf3",
+          "bytes": 3607018
+        }
+      ]
+    },
+    {
+      "id": "ngsl-bsl",
+      "category": "wordlist",
+      "tier": "B",
+      "role": "supplement",
+      "title": "Business Service List (BSL) 1.2",
+      "authors": "Charles Browne, Brent Culligan",
+      "homepage": "https://www.newgeneralservicelist.com/business-service-list",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0",
+      "copyright": "Charles Browne and Brent Culligan",
+      "license_evidence": {
+        "quote": "Business Service List by Browne, C. and Culligan, B., is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License. Permissions beyond the scope of this license may be available at www.charlie-browne.com",
+        "url": "https://www.newgeneralservicelist.com/business-service-list"
+      },
+      "summary_ja": "ビジネス文書 6,400 万語のコーパスから抽出した、NGSL に含まれないビジネス英語 1,744 語（頻度順位と3段階の帯つき）。TSL と 575 語が共通で、その共通部分は優先度の高い語として使える。",
+      "attribution": "Business Service List (BSL) 1.2 by Charles Browne and Brent Culligan, https://www.newgeneralservicelist.com/business-service-list, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Unmodified.",
+      "notes_ja": [
+        "統計ファイルは見出し行に空の列が6つあり、迷い込んだセル（`581.3333333`）が1つある。使うのは先頭5列。",
+        "説明つき一覧の冒頭は 1.0 のままで（「approximately 1754 words」）、旧ドメイン .org を案内している。",
+        "研究向け語形ファイルは UTF-8、教材向けはコメント行なし。",
+        "NGSL との重複はない。NAWL とは 513 語が共通。"
+      ],
+      "files": [
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/644518e36de39033442a5aa9/1682249955219/BSL_1.20_stats.csv",
+          "path": "BSL_1.20_stats.csv",
+          "note": "見出し語, BSL 順位, Band(1–3), SFI, U。1,744 行",
+          "sha256": "45055265eb4e74c65f5d26edabbc1a0da38c45bbb924cd9bd01fd391b74ff157",
+          "bytes": 59643
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/6445196c96519e3f970be88a/1682250092935/BSL_1.20_alphabetized_description.txt",
+          "path": "BSL_1.20_alphabetized_description.txt",
+          "note": "説明とアルファベット順の 1,744 語",
+          "sha256": "8a17b77465ecb382b33af4567ab1427c0950e2c0db8490cb83abf286bf9379ac",
+          "bytes": 18215
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/644519804d4b020935b452f7/1682250112704/BSL_1.20_lemmatized_for_teaching.csv",
+          "path": "BSL_1.20_lemmatized_for_teaching.csv",
+          "note": "見出し語と一般的な活用形",
+          "sha256": "0073a91b4186dc0bba0960f2ed9486bd117177403f4e0ac9f3738474f2b2a3c9",
+          "bytes": 43830
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/64451975c6ed9c0cbdedcdd3/1682250101796/BSL_1.20_lemmatized_for_research.csv",
+          "path": "BSL_1.20_lemmatized_for_research.csv",
+          "note": "見出し語とあり得るすべての活用形。UTF-8",
+          "sha256": "c29d181e7916250d21b5c41d63bdcfa67c992f66ae1dbaa207db82728f16d54d",
+          "bytes": 52302
+        }
+      ]
+    },
+    {
+      "id": "ngsl-nawl",
+      "category": "wordlist",
+      "tier": "B",
+      "role": "supplement",
+      "title": "New Academic Word List (NAWL) 1.2",
+      "authors": "Charles Browne, Brent Culligan, Joseph Phillips",
+      "homepage": "https://www.newgeneralservicelist.com/new-academic-word-list",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0",
+      "copyright": "Charles Browne, Brent Culligan and Joseph Phillips",
+      "license_evidence": {
+        "quote": "New Academic Word List by Browne, C., Culligan, B., and Phillips, J. is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License. Permissions beyond the scope of this license may be available at www.charlie-browne.com",
+        "url": "https://www.newgeneralservicelist.com/new-academic-word-list"
+      },
+      "summary_ja": "学術英語 2.88 億語のコーパスから抽出した、NGSL に含まれない学術語 957 語。TOEIC との関係は薄いが、公式ファイルの中で唯一、品詞と日本語訳の入った表（要取得）がある。",
+      "attribution": "New Academic Word List (NAWL) 1.2 by Charles Browne, Brent Culligan and Joseph Phillips, https://www.newgeneralservicelist.com/new-academic-word-list, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Unmodified.",
+      "notes_ja": [
+        "`NAWL_1.2_with_en_definitions.csv`（見出し語, 英英定義, 品詞, 日本語訳）は TSL の 229 語・BSL の 513 語を含み、公式の和訳が得られる唯一のファイル。和訳は抜き取り 40 件中 37 件が正確だった。",
+        "ただし英英定義の列には市販辞典とほぼ同文のもの（抜き取り 43 件中 5 件）が含まれるので、同梱せず「要取得」にしている。使うなら見出し語・品詞・日本語訳の列だけを取り出す。",
+        "同ファイルには不具合がある（distribution の定義が `#NAME?`、DESCENDENT の行が空、cheers / criteria / founds / headquarter が統計ファイルの見出し語と不一致、品詞の誤りが数件）。",
+        "統計ファイルは UTF-8（BOM つき）でアルファベット順。教材向け語形ファイルは cp1252・ヘッダなし。"
+      ],
+      "files": [
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/644e0cc3e22fd95fbef5d060/1682836675261/NAWL_1.2_stats.csv",
+          "path": "NAWL_1.2_stats.csv",
+          "note": "見出し語, 順位, Band, SFI, U。957 行",
+          "sha256": "4c99a9512730496fb19b7fbdd69831a1333ac3dd5f10cafb71487dd03c8f41f0",
+          "bytes": 25103
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/644e0e936f1c072f5a0503f8/1682837139514/NAWL_1.2_alphabetized_description.txt",
+          "path": "NAWL_1.2_alphabetized_description.txt",
+          "note": "説明とアルファベット順の一覧",
+          "sha256": "88a99099e10010ea40992cca4a5119102d05a0f2888ee5d43d4c8b4afd597fef",
+          "bytes": 10340
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/643c7cda2718d441715f127a/1681685722921/NAWL_1.2_lemmatized_for_teaching.csv",
+          "path": "NAWL_1.2_lemmatized_for_teaching.csv",
+          "note": "見出し語と一般的な活用形。cp1252",
+          "sha256": "1790b0fa22c5815ebf5a9a15c9363c03a6e906c77bf217f99033734f1459137b",
+          "bytes": 23608
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/643c7cf96a3ed81c74e87a01/1681685753444/NAWL_1.2_lemmatized_for_research.csv",
+          "path": "NAWL_1.2_lemmatized_for_research.csv",
+          "note": "見出し語とあり得るすべての活用形",
+          "sha256": "c28ef95623d79c08a4060d6d6d51d3331115e75a18ee247caa4cc3ae5506b92e",
+          "bytes": 25980
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/643c7da6097db81d6db11e39/1681685926392/NAWL_1.2_with_en_definitions.csv",
+          "path": "NAWL_1.2_with_en_definitions.csv",
+          "note": "見出し語, 英英定義, 品詞, 日本語訳（959 行）。英英定義の列は参照のみ",
+          "on_demand": true,
+          "sha256": "2eca6b402b2cd17a8a0ce79f0ab6880bef8af2f4dbab38d045321cecaa3284a4",
+          "bytes": 71275
+        }
+      ]
+    },
+    {
+      "id": "ngsl-spoken",
+      "category": "wordlist",
+      "tier": "B",
+      "role": "supplement",
+      "title": "New General Service List – Spoken (NGSL-S) 1.2",
+      "authors": "Charles Browne, Brent Culligan",
+      "homepage": "https://www.newgeneralservicelist.com/ngsl-spoken",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0",
+      "copyright": "Charles Browne and Brent Culligan",
+      "license_evidence": {
+        "quote": "New General Service List-Spoken by Browne, C. and Culligan, B., is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License. Permissions beyond the scope of this license may be available at www.charlie-browne.com",
+        "url": "https://www.newgeneralservicelist.com/ngsl-spoken"
+      },
+      "summary_ja": "話し言葉での頻度順に並べた 721 語（うち 697 語は NGSL の語、残りは数詞）。リスニング向けの例文に使う語を選ぶときの目安になる。",
+      "attribution": "New General Service List – Spoken (NGSL-S) 1.2 by Charles Browne and Brent Culligan, https://www.newgeneralservicelist.com/ngsl-spoken, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Unmodified.",
+      "notes_ja": [
+        "統計ファイルは順位順に並んでおらず、true の行が `TRUE` に化けて値が `#N/A` になっている（使える順位は 720 語分）。",
+        "英英定義ファイル（`NGSL-Spoken_12_with_en_definitions.csv`）は収録対象から外した。67 のセルに辞書サイトからのコピー跡（改行なし空白）があり、抜き取り 29 件中 11 件が市販の学習者用辞典とほぼ同文だったため。"
+      ],
+      "files": [
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/6444ba6395e28d410bc21778/1682225763632/NGSL-Spoken_1.2_stats.csv",
+          "path": "NGSL-Spoken_1.2_stats.csv",
+          "note": "見出し語, 順位, SFI, U。721 行",
+          "sha256": "07708940c50a07cac4f507fd1e87bdd50081d7b87713a66a99beb3c8c4d11ac8",
+          "bytes": 17394
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/6444baca95e28d410bc22867/1682225866243/NGSL-Spoken_1.2_alphabetized_description.txt",
+          "path": "NGSL-Spoken_1.2_alphabetized_description.txt",
+          "note": "説明とアルファベット順の一覧",
+          "sha256": "56fc8be5a830c15cb18db7a14444c28ee39f7d15530532f2c01387d5a99d160f",
+          "bytes": 5495
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/6444bad7a2f83c778ba8a618/1682225879783/NGSL-Spoken_1.2_lemmatized_for_teaching.csv",
+          "path": "NGSL-Spoken_1.2_lemmatized_for_teaching.csv",
+          "note": "見出し語と一般的な活用形",
+          "sha256": "91736c7a99b85b3df78b186ff43e227c945e6f46cd8a04ae1e6fa2462c2d17f4",
+          "bytes": 17754
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/6444c04fc34dc15e9e633290/1682227279237/NGSL-Spoken_1.2_lemmatized_for_research.csv",
+          "path": "NGSL-Spoken_1.2_lemmatized_for_research.csv",
+          "note": "見出し語とあり得るすべての活用形。UTF-8（BOM つき）",
+          "sha256": "1fcf504b7d37fd29dd8d9d1b317b668ef2bdc76010d39c3ecc36d4b574e43877",
+          "bytes": 27742
+        }
+      ]
+    },
+    {
+      "id": "ngsl-gr",
+      "category": "wordlist",
+      "tier": "B",
+      "role": "supplement",
+      "title": "New General Service List – Graded Reader (NGSL-GR) 1.0",
+      "authors": "Charles Browne, Brent Culligan",
+      "homepage": "https://www.newgeneralservicelist.com/ngsl-graded-reader",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0",
+      "copyright": "Charles Browne and Brent Culligan",
+      "license_evidence": {
+        "quote": "It is available for free via a Share and Share Alike Creative Commons license and all we ask is that you properly cite us [...] New General Service List - Graded Reader by Browne, C., and Culligan, B., is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.",
+        "url": "https://www.newgeneralservicelist.com/ngsl-graded-reader"
+      },
+      "summary_ja": "NGSL の頻度順位を約 5,000 語まで延長した一覧（5,050 語）。TSL の 743 語・BSL の 1,194 語を含むので、TSL / BSL の語に一般的な頻度の順序を与えたり、例文の「目標語以外の語」をやさしく保つ目安に使える。",
+      "attribution": "New General Service List – Graded Reader (NGSL-GR) 1.0 by Charles Browne and Brent Culligan (2024), https://www.newgeneralservicelist.com/ngsl-graded-reader, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Unmodified.",
+      "notes_ja": [
+        "ID 1–50 は補助語、51–2859 が NGSL（順位順）、2860–5050 が追加の 2,191 語。頻度の値や帯の列はない（ページでは 11 段階の帯を定義：レベル1–8 は各 400 語、9–11 は各 600 語）。",
+        "`TRUE` / `FALSE` / `I` の表記崩れ、曜日・月名の大文字、`café` を含む。UTF-8（BOM つき）。"
+      ],
+      "files": [
+        {
+          "url": "https://static1.squarespace.com/static/64336926d7c6bb38965fdf3b/t/67ab35a409ab9469c8237b23/1739273636459/NGSL-GR_rank.csv",
+          "path": "NGSL-GR_rank.csv",
+          "note": "WordID, Word。5,050 行",
+          "sha256": "5c4f7bb84b5d74d7481d43483b811f1591bd667b86a6131f1566fdf07cade91e",
+          "bytes": 68472
+        }
+      ]
+    },
+    {
+      "id": "detent-tsl-ja",
+      "category": "community",
+      "tier": "B",
+      "role": "supplement",
+      "title": "Detent 単語データ（TSL 1.2 日本語版）",
+      "authors": "wagyu17",
+      "homepage": "https://github.com/wagyu17/detent",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0",
+      "copyright": "wagyu17; word list by Charles Browne and Brent Culligan",
+      "license_evidence": {
+        "quote": "The word data in data/ and the records in process/ are licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/legalcode",
+        "url": "https://raw.githubusercontent.com/wagyu17/detent/d4c336d49a25cbd5dcc13d835675f49c340a7ded/LICENSE"
+      },
+      "summary_ja": "TSL 1.2 の全 1,250 語に、品詞・短い和訳・複数の語義・英文例・その和訳を付けた表。検証した TSL＋和訳データの中で和訳の質が最も高かった（抜き取り 60 語すべて TOEIC の語義として適切）。",
+      "attribution": "Detent word data (TSL 1.2 Japanese edition) by wagyu17, https://github.com/wagyu17/detent (commit d4c336d), licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Adapted from the TOEIC Service List 1.2 by Charles Browne and Brent Culligan, https://www.newgeneralservicelist.com/toeic-service-list, CC BY-SA 4.0. Unmodified.",
+      "notes_ja": [
+        "和訳と例文は LLM（Claude）で生成したもので、第三者による校閲は入っていない（作者の README に明記）。市販の単語帳・辞書の訳や例文は使っていないとされ、生成仕様（`GEN_SPEC.md`）と検証仕様（`VERIFY_SPEC.md`）が公開されている。",
+        "2026-11-21 公開の新しい単独作者のデータ。製品に入れる前に、他のソース（JMdict・ウィクショナリー・日本語 WordNet）と食い違う語を人の目で確認するのがよい。",
+        "見出し語が公式リストから2語だけ変えてある（pant→pants、housekeep→housekeeping）。並び順は公式の TSL 順位と同じ。",
+        "例文の和訳のうち 138 件は常体。同義語の組で短い和訳が同じになっているものが 24 件ある。",
+        "NAWL 版（`nawl.csv`、945 語）は「要取得」。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/wagyu17/detent/d4c336d49a25cbd5dcc13d835675f49c340a7ded/data/tsl.csv",
+          "path": "tsl.csv",
+          "note": "order, headword, pos, gloss_short, glosses, example_en, example_ja, note, free_in_app, also_in。1,250 行。UTF-8・CRLF",
+          "sha256": "7cfca872b7abef3e4e904388622c95cd3dc24ec71b46bb90ca363f418062e88b",
+          "bytes": 247061
+        },
+        {
+          "url": "https://raw.githubusercontent.com/wagyu17/detent/d4c336d49a25cbd5dcc13d835675f49c340a7ded/LICENSE",
+          "path": "LICENSE",
+          "note": "CC BY-SA 4.0 の表示と元リストのクレジット",
+          "sha256": "d58497c51dce67ea63d84ab5673aef3066826e6f3bbe4e2a3ee79a481f42394f",
+          "bytes": 438
+        },
+        {
+          "url": "https://raw.githubusercontent.com/wagyu17/detent/d4c336d49a25cbd5dcc13d835675f49c340a7ded/README.md",
+          "path": "README.md",
+          "note": "ライセンス、TSL からの変更点、AI 生成である旨、商標の注記",
+          "sha256": "231f5acb5fb347bec3f9f6351ac5fae9d6ea609d7aeae72b03911f4cf7aca5b7",
+          "bytes": 4123
+        },
+        {
+          "url": "https://raw.githubusercontent.com/wagyu17/detent/d4c336d49a25cbd5dcc13d835675f49c340a7ded/process/GEN_SPEC.md",
+          "path": "process/GEN_SPEC.md",
+          "note": "生成仕様（来歴の記録）",
+          "sha256": "3a1ea6872da1c90f2cea72b733c99a48a71ec9404dc08e22e2af28097885ea71",
+          "bytes": 4544
+        },
+        {
+          "url": "https://raw.githubusercontent.com/wagyu17/detent/d4c336d49a25cbd5dcc13d835675f49c340a7ded/process/VERIFY_SPEC.md",
+          "path": "process/VERIFY_SPEC.md",
+          "note": "検証仕様（来歴の記録）",
+          "sha256": "6b0295b2474ddb329fa2b8200f2a7e196d0e3b08182ce75cb9edc0179d4d3668",
+          "bytes": 2363
+        },
+        {
+          "url": "https://raw.githubusercontent.com/wagyu17/detent/d4c336d49a25cbd5dcc13d835675f49c340a7ded/data/nawl.csv",
+          "path": "nawl.csv",
+          "note": "NAWL 1.2 版（945 語）",
+          "on_demand": true,
+          "sha256": "151541132cbbff0cc0bc057dead12afa0c4991f4bfc80d7c4aaf10ed81c5454c",
+          "bytes": 192706
+        }
+      ]
+    },
+    {
+      "id": "ngsl-tsl-flashcards",
+      "category": "community",
+      "tier": "B",
+      "role": "supplement",
+      "title": "NGSL 1.2 + TSL 1.2 全4,059語 網羅フラッシュカード",
+      "authors": "masahisa-yamamoto",
+      "homepage": "https://github.com/masahisa-yamamoto/ngsl-tsl-flashcards",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0（データ）/ MIT（スクリプト、未収録）",
+      "copyright": "masahisa-yamamoto; word lists by Charles Browne, Brent Culligan and Joseph Phillips",
+      "license_evidence": {
+        "quote": "The vocabulary lists, sentences, translations, grammar notes, and exported text files in `data/` and `output/` are licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).",
+        "url": "https://raw.githubusercontent.com/masahisa-yamamoto/ngsl-tsl-flashcards/65690eb1022049fdc030fb55dabda1e71470f632/LICENSE"
+      },
+      "summary_ja": "NGSL＋TSL の 4,059 語すべてを、リスト外の語を使わずに 840 文（各 15–38 語）へ詰めた英文と和訳。やろうとしている「重要語を少数の文で網羅する」方式の先行例で、検証でも網羅率 100% を再現できた。",
+      "attribution": "\"NGSL 1.2 + TSL 1.2 全4,059語 網羅フラッシュカード\" (840 sentences with Japanese translations) by masahisa-yamamoto, https://github.com/masahisa-yamamoto/ngsl-tsl-flashcards (commit 65690eb), licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Based on the New General Service List 1.2 (Browne, Culligan & Phillips) and the TOEIC Service List 1.2 (Browne & Culligan), https://www.newgeneralservicelist.com, CC BY-SA 4.0. Unmodified.",
+      "notes_ja": [
+        "英文・和訳は LLM エージェントが生成したもの（リポジトリ内の「ネイティブ監査」メモも機械生成）。人による校閲の記録はない。公開は 2026-12-20、コミットは1件のみ。",
+        "抜き取り 66 文の評価は「問題なし 59・不自然 7・誤り 0」。ただし TOEIC らしい場面の文は約3分の1（workplace タグは 840 文中 152 文）で、政治・家庭などの話題も多い。",
+        "この文をもとに自分の文を作ると、その成果物は CC BY-SA 4.0 の改変物になる（CC BY-SA 4.0 または GPLv3 で公開する必要がある）。完全に独自の例文セットにしたいなら、比較用のベンチマークとしてだけ使う。",
+        "既存の文との一致は検出されなかった（Tatoeba の英文 204 万件と完全一致 0 件）。DUO 3.0 は方式の説明として名前が出るだけ。",
+        "網羅判定と語形照合のスクリプト（`scripts/validator.py`, `scripts/lexicon.py`、MIT）は上流リポジトリにある。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/masahisa-yamamoto/ngsl-tsl-flashcards/65690eb1022049fdc030fb55dabda1e71470f632/output/ngsl_tsl_flashcards.csv",
+          "path": "ngsl_tsl_flashcards.csv",
+          "note": "Rank, Level, DifficultyScore, ID, Chapter, Style, English, Japanese, Targets, Structure, GrammarPoints, Tags。840 行。UTF-8（BOM つき）",
+          "sha256": "16a66946d743c69ad7e6d605f2267ce30483920365b6ef1c0a5ab258e227c8a8",
+          "bytes": 1095479
+        },
+        {
+          "url": "https://raw.githubusercontent.com/masahisa-yamamoto/ngsl-tsl-flashcards/65690eb1022049fdc030fb55dabda1e71470f632/output/coverage_report.json",
+          "path": "coverage_report.json",
+          "note": "4,059 の見出し語それぞれが出てくる文 ID の索引",
+          "sha256": "8846191f91474feed87e29d7f0499055d388bfcca072ac7a4adeea30f77c8cdc",
+          "bytes": 442646
+        },
+        {
+          "url": "https://raw.githubusercontent.com/masahisa-yamamoto/ngsl-tsl-flashcards/65690eb1022049fdc030fb55dabda1e71470f632/LICENSE",
+          "path": "LICENSE",
+          "note": "データ CC BY-SA 4.0 / スクリプト MIT の表示と NGSL・TSL のクレジット",
+          "sha256": "e7dc5a4ceb9667ee51f8bb2993e18bda9417d05bd82a1161df0ded082721cb2c",
+          "bytes": 2124
+        },
+        {
+          "url": "https://raw.githubusercontent.com/masahisa-yamamoto/ngsl-tsl-flashcards/65690eb1022049fdc030fb55dabda1e71470f632/README.md",
+          "path": "README.md",
+          "note": "説明、ファイル構成、出典",
+          "sha256": "8c4f87ebec157fa9492beac2eda92cf7fcc1fffe858fb2d0499dc7bfdc9d4c5b",
+          "bytes": 6692
+        }
+      ]
+    },
+    {
+      "id": "phrase-ledger-toeic-words",
+      "category": "community",
+      "tier": "B",
+      "role": "supplement",
+      "title": "印帳 多益單字資料集（Stamp Ledger TOEIC Vocabulary Dataset）",
+      "authors": "紫芙數位 Zifu Digital（syusuke520）",
+      "homepage": "https://github.com/syusuke520/phrase-ledger-toeic-words",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0",
+      "copyright": "Zifu Digital; word lists by Charles Browne, Brent Culligan and Joseph Phillips",
+      "license_evidence": {
+        "quote": "The word selection in these files is based on the NGSL, TSL, BSL and NAWL (all CC BY-SA 4.0 by Charles Browne, Brent Culligan and Joseph Phillips). Part of speech, Chinese meanings, example sentences and level grouping were added by this project. This adapted data is released under CC BY-SA 4.0.",
+        "url": "https://raw.githubusercontent.com/syusuke520/phrase-ledger-toeic-words/62610562390bf44711dd75a6ec2adc48bee17ad9/ATTRIBUTION.txt"
+      },
+      "summary_ja": "NGSL / TSL / BSL / NAWL を土台にした 6,730 語に、品詞と短い英文例（約 8,300 文、職場の場面が中心）を付けた表。語義は繁体字中国語。英文例と品詞を参照・再利用する用途に向く。",
+      "attribution": "印帳 多益單字資料集 / Stamp Ledger TOEIC Vocabulary Dataset by 紫芙數位 Zifu Digital, https://github.com/syusuke520/phrase-ledger-toeic-words (commit 6261056), licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Word selection based on the NGSL 1.2, TSL 1.2, BSL 1.2 and NAWL 1.2 by Browne, Culligan & Phillips, https://www.newgeneralservicelist.com, CC BY-SA 4.0. Unmodified.",
+      "notes_ja": [
+        "スコア帯（450 / 600 / 730 / 860 / 900+）は作成者の判断による区分で、コーパスの統計ではない。リストの頻度順位ともゆるくしか対応しない。",
+        "1,219 語（18%）は4つの元リストのどれにも含まれない（900+ 帯の 305 語中 253 語がこれに当たり、abstruse・bellicose のようなTOEIC らしくない語が多い）。頻度順位は公式リストから取り、帯とリスト外の語は無視するのがよい。",
+        "英文例は短く（中央値 6 語）、抜き取り 34 文はすべて自然だった。作成方法の詳細は書かれていない（一部は機械生成とみられる）。",
+        "日本語は含まれない。CSV は UTF-8（BOM つき）。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/syusuke520/phrase-ledger-toeic-words/62610562390bf44711dd75a6ec2adc48bee17ad9/words.csv",
+          "path": "words.csv",
+          "note": "level, set, word, pos, zh, example, example_zh, example2, example2_zh。6,730 行",
+          "sha256": "414d88d10e99a754825eada26056402ab36c3c65feaf77f84ed4777891ba18a0",
+          "bytes": 958377
+        },
+        {
+          "url": "https://raw.githubusercontent.com/syusuke520/phrase-ledger-toeic-words/62610562390bf44711dd75a6ec2adc48bee17ad9/ATTRIBUTION.txt",
+          "path": "ATTRIBUTION.txt",
+          "note": "出典とライセンスの表示（データと一緒に配布するよう求められている）",
+          "sha256": "78a2dc2555b9fbd75aca0ce5c5b8bca0fa095dec6364ff2d6800e0ed30507ad8",
+          "bytes": 1908
+        },
+        {
+          "url": "https://raw.githubusercontent.com/syusuke520/phrase-ledger-toeic-words/62610562390bf44711dd75a6ec2adc48bee17ad9/LICENSE.txt",
+          "path": "LICENSE.txt",
+          "note": "CC BY-SA 4.0 への案内",
+          "sha256": "2a2ddd32e9e86b0282478b57c02607abb778cc22a34e2b1997367973c96e70a0",
+          "bytes": 417
+        },
+        {
+          "url": "https://raw.githubusercontent.com/syusuke520/phrase-ledger-toeic-words/62610562390bf44711dd75a6ec2adc48bee17ad9/README.md",
+          "path": "README.md",
+          "note": "列の説明と推奨クレジット",
+          "sha256": "9a03711aab03cff8b367ccb1e26400bcd2c8d3d6d5e25bb395cbce04911766bb",
+          "bytes": 2451
+        }
+      ]
+    },
+    {
+      "id": "flashcard-data-tsl",
+      "category": "community",
+      "tier": "B",
+      "role": "reference",
+      "title": "FlashCard-Data（TSL の4択クイズ用データ）",
+      "authors": "TKomi",
+      "homepage": "https://github.com/TKomi/FlashCard-Data",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0（README の記載のみ）",
+      "copyright": "TKomi; word list by Charles Browne and Brent Culligan",
+      "license_evidence": {
+        "quote": "NGSLPによる収録データのオリジナルデータはCC-BY-SA 4.0でライセンスされています。したがってCC-BY-SAライセンスに則り、本リポジトリのデータもまたCC-BY-SA 4.0ライセンスで公開しています。",
+        "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/README.md"
+      },
+      "summary_ja": "TSL 1,250 語を頻度順に 50 語ずつ 25 ファイルに分け、各語に和訳1つと誤答選択肢3つを付けた JSON。4択クイズの形の参考と、和訳の照合用。",
+      "attribution": "FlashCard-Data (TOEIC Service List quiz data) by TKomi, https://github.com/TKomi/FlashCard-Data (commit 9cb59d2), licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Based on the TOEIC Service List 1.2 by Charles Browne and Brent Culligan, https://www.newgeneralservicelist.com/toeic-service-list, CC BY-SA 4.0.",
+      "notes_ja": [
+        "和訳と誤答選択肢は ChatGPT で生成したもの（README に記載）。全体の 5–10% は語義がずれるか曖昧で、明らかな誤りも数件ある（overhead→高い、poorly→貧しく、authorization→認証）。誤答選択肢が実は正解になっている例が少なくとも 12 件ある。",
+        "品詞はない。ライセンスは README の記載のみで、LICENSE ファイルはない。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/README.md",
+          "path": "README.md",
+          "note": "ライセンスの記載がある唯一のファイル",
+          "on_demand": true,
+          "sha256": "a4bec6676a004fd063b8565fd14709d1f2a2f3caaac014ff6698aad87e36eead",
+          "bytes": 1882
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/index.json",
+          "path": "index.json",
+          "note": "25 ファイルの索引",
+          "on_demand": true,
+          "sha256": "b4a885e958db61fd82acf700dd41a505ae00daef1e2a9ec86d9a920acc9e10a8",
+          "bytes": 3824
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/wordSet.schema.json",
+          "path": "wordSet.schema.json",
+          "note": "JSON スキーマ",
+          "on_demand": true,
+          "sha256": "b7853936bd64da2624c52343eece63c282a8764d0019a597eb11b9bbcb6be190",
+          "bytes": 749
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part1.json",
+          "path": "tsl/part1.json",
+          "note": "順位 1–50",
+          "on_demand": true,
+          "sha256": "bde732703b599e4580707229a75219ad4dab9f298f74987048385fe06d67a492",
+          "bytes": 8313
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part2.json",
+          "path": "tsl/part2.json",
+          "note": "順位 51–100",
+          "on_demand": true,
+          "sha256": "0346475e94afcd4ce91c53a534475bc31c4c8b19b4a5938267011c7bb3d0b653",
+          "bytes": 8598
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part3.json",
+          "path": "tsl/part3.json",
+          "note": "順位 101–150",
+          "on_demand": true,
+          "sha256": "03be64c6e02bf974c6fcc381e6d08e255dce19a3663c3c6ac4e182705a5eb456",
+          "bytes": 8499
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part4.json",
+          "path": "tsl/part4.json",
+          "note": "順位 151–200",
+          "on_demand": true,
+          "sha256": "c8459b0abe3df4b400e1b0d6005240a72920cf6bb9acd257bfd4bbf15d174d04",
+          "bytes": 8949
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part5.json",
+          "path": "tsl/part5.json",
+          "note": "順位 201–250",
+          "on_demand": true,
+          "sha256": "0a86aeecb39de7def51a3baaec753730dee6e312d1cf997d6610a66777377aed",
+          "bytes": 8707
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part6.json",
+          "path": "tsl/part6.json",
+          "note": "順位 251–300",
+          "on_demand": true,
+          "sha256": "8595e72b74f9758b01c20a1c5f84e597cd2c90340b8a91fd713b0f60f88b8e83",
+          "bytes": 8741
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part7.json",
+          "path": "tsl/part7.json",
+          "note": "順位 301–350",
+          "on_demand": true,
+          "sha256": "6a8b4a2b5234e4fbb42b27bfabd34d68800397627b222b6b9ffa2a1f51c229ec",
+          "bytes": 8611
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part8.json",
+          "path": "tsl/part8.json",
+          "note": "順位 351–400",
+          "on_demand": true,
+          "sha256": "ac4f91788d67ef5bba7b963d37d417550b89729bdd094be09074d262d59f8662",
+          "bytes": 8782
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part9.json",
+          "path": "tsl/part9.json",
+          "note": "順位 401–450",
+          "on_demand": true,
+          "sha256": "7ea5a014c1dc34d23fddf18b162d5b43371ce25b4c6228f43f52ab5913797fbc",
+          "bytes": 8726
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part10.json",
+          "path": "tsl/part10.json",
+          "note": "順位 451–500",
+          "on_demand": true,
+          "sha256": "ab6808de2a7e03fade0c5b926da8a4e2bbbda35df3f458987cfa5d7d70a0b62d",
+          "bytes": 8713
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part11.json",
+          "path": "tsl/part11.json",
+          "note": "順位 501–550",
+          "on_demand": true,
+          "sha256": "0f1b50d33cdc448397520497b8d23a1ae4eafffb390f748c8c7b9f01198d34f5",
+          "bytes": 8558
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part12.json",
+          "path": "tsl/part12.json",
+          "note": "順位 551–600",
+          "on_demand": true,
+          "sha256": "c89caddbc2b8cef7b4413d47efb8a0890c7394fda527c17d31ff1b57c92d15fb",
+          "bytes": 8509
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part13.json",
+          "path": "tsl/part13.json",
+          "note": "順位 601–650",
+          "on_demand": true,
+          "sha256": "90dde5804803a418c5e25184c96013b690f887aa98d4fb7c055ddd41cd845757",
+          "bytes": 8716
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part14.json",
+          "path": "tsl/part14.json",
+          "note": "順位 651–700",
+          "on_demand": true,
+          "sha256": "9a83d6b7ce85b3e307fea5c549493f4085314d6345203aae49e19222cef3115d",
+          "bytes": 8652
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part15.json",
+          "path": "tsl/part15.json",
+          "note": "順位 701–750",
+          "on_demand": true,
+          "sha256": "dfedaab9d79f25f17c4a332e5fd45a921072f624154e76b1c82b6d8f0f222b79",
+          "bytes": 8596
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part16.json",
+          "path": "tsl/part16.json",
+          "note": "順位 751–800",
+          "on_demand": true,
+          "sha256": "d88b40d0a568b079f43b81fb4d852a88150dae64b9ff7bdf77ebc72fa2b364a4",
+          "bytes": 8749
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part17.json",
+          "path": "tsl/part17.json",
+          "note": "順位 801–850",
+          "on_demand": true,
+          "sha256": "5f33aaff6649f9986632716750e4a02fe09e3fd4e648ee7144aec50ae81441ce",
+          "bytes": 8622
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part18.json",
+          "path": "tsl/part18.json",
+          "note": "順位 851–900",
+          "on_demand": true,
+          "sha256": "63591bbac2f4be5042b372b1c02037dbfa8bbee2406e0d53da50c89d97ffe4a5",
+          "bytes": 8605
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part19.json",
+          "path": "tsl/part19.json",
+          "note": "順位 901–950",
+          "on_demand": true,
+          "sha256": "dfdf2795074a8d3e134aa62f80a21d6bdbbf6d3b5f7a31e38c0f1fb4394c8a4a",
+          "bytes": 8689
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part20.json",
+          "path": "tsl/part20.json",
+          "note": "順位 951–1000",
+          "on_demand": true,
+          "sha256": "7b2c0c5a1abab0d92126c010dd2df38b21bfb3096b9c2f00c42614b0f29f300c",
+          "bytes": 8579
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part21.json",
+          "path": "tsl/part21.json",
+          "note": "順位 1001–1050",
+          "on_demand": true,
+          "sha256": "8187e94d4c32aacacb40be72ff60357ccbab79f6a5a2fb06c94496263aafa2a9",
+          "bytes": 8712
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part22.json",
+          "path": "tsl/part22.json",
+          "note": "順位 1051–1100",
+          "on_demand": true,
+          "sha256": "6b967b9706c2388914f827d77dbb7dc750fb03d8f6ed98ab981b40876092bf4c",
+          "bytes": 8603
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part23.json",
+          "path": "tsl/part23.json",
+          "note": "順位 1101–1150",
+          "on_demand": true,
+          "sha256": "3a27b99b4c95a013dd9f713047a34132254ba8f2cc28b2fb66d77a6e0a8adb97",
+          "bytes": 8647
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part24.json",
+          "path": "tsl/part24.json",
+          "note": "順位 1151–1200",
+          "on_demand": true,
+          "sha256": "e1ace30275e8fd851ebe0a6b8a0c645f82823821bc560db34f4fc0ba310300c9",
+          "bytes": 8565
+        },
+        {
+          "url": "https://raw.githubusercontent.com/TKomi/FlashCard-Data/9cb59d2086843d7f365afe64796196ac12897e60/tsl/part25.json",
+          "path": "tsl/part25.json",
+          "note": "順位 1201–1250",
+          "on_demand": true,
+          "sha256": "3145055ee827deb297313c79c83fc04c9928227fc35ed1ec7b7641554359fb5e",
+          "bytes": 8567
+        }
+      ]
+    },
+    {
+      "id": "wnja",
+      "category": "gloss",
+      "tier": "A",
+      "role": "core",
+      "title": "日本語 WordNet 2.1（Japanese WordNet）",
+      "authors": "NICT（情報通信研究機構）, Francis Bond, 栗林孝行",
+      "homepage": "https://bond-lab.github.io/wnja/",
+      "license": "LicenseRef-Japanese-WordNet",
+      "license_name": "日本語 WordNet ライセンス（WordNet 型の寛容ライセンス）",
+      "copyright": "2009-2011 NICT, 2012-2015 Francis Bond, 2016-2017 Francis Bond and Takayuki Kuribayashi, 2018-2020 Francis Bond, 2021-2026 Francis Bond and Takayuki Kuribayashi",
+      "license_evidence": {
+        "quote": "Permission to use, copy, modify and distribute this software and database and its documentation for any purpose and without fee or royalty is hereby granted, provided that you agree to comply with the following copyright notice and statements, including the disclaimer, and that the same appear on ALL copies of the software, database and documentation, including modifications that you make for internal use or for distribution.",
+        "url": "https://raw.githubusercontent.com/bond-lab/wnja/d2caab03eefb0c9ed54d5b090452f91bb5c8ed95/docs/license.txt"
+      },
+      "summary_ja": "Princeton WordNet 3.0 の概念（synset）に日本語の語・定義・例文を対応させた辞書。57,885 概念に日本語の語、67,064 の日本語定義、35,359 の例文。TSL の見出し語の 94.7% に候補がある。語義ごとに日本語が分かれているので、和訳の候補出しと語義の切り分けに使う。",
+      "attribution": "Japanese Wordnet (v2.1), Copyright 2009-2011 NICT, 2012-2015 Francis Bond, 2016-2017 Francis Bond and Takayuki Kuribayashi, 2018-2020 Francis Bond, 2021-2026 Francis Bond and Takayuki Kuribayashi; https://bond-lab.github.io/wnja/ (Japanese WordNet licence; text in LICENSES/LicenseRef-Japanese-WordNet.txt). English side: WordNet 3.0 Copyright 2006 by Princeton University. All rights reserved.",
+      "notes_ja": [
+        "著作権表示と許諾文を、改変物を含むすべての複製に付けることが条件（`license.txt` を必ず一緒に配布する）。NICT の名称を宣伝に使うことは禁止。",
+        "プロジェクトのページには「同じライセンスのもとに置く限り」という言い換えもあるので、派生した表もこのディレクトリのライセンスのまま独立させておくのが無難。",
+        "日本語の語は概念単位の類義語の集合で、順位づけがなくノイズもある（invoice に「書き出し」「勘定」…「愛想」など）。そのまま学習者に見せず、JMdict やウィクショナリーの候補を選別する材料として使う。日本語定義は英語定義の硬い直訳。",
+        "英語の見出し語＋品詞から概念を引くには Princeton WordNet 3.0（`WNdb-3.0.tar.gz`、WordNet ライセンス、要取得）が必要。",
+        "v1.1 の対訳表（定義 135,692 組、例文 48,276 組）は「要取得」。例文の和訳は抜き取り 45 件中 9 件が誤訳だったので、参照用にとどめる。",
+        "v2.1（2026-10）は LLM を使った点検で 2,277 語義を削除した版。"
+      ],
+      "files": [
+        {
+          "url": "https://github.com/bond-lab/wnja/releases/download/v2.1/wnja-2.1.tar.xz",
+          "path": "wnja-2.1.tar.xz",
+          "note": "WN-LMF XML（展開後 約49 MB）と LICENSE, README, CONTRIBUTORS",
+          "sha256": "e6f141db243a78c729f5ef29a0dd2bdf434087dae170ad49b01034f19d9ff584",
+          "bytes": 4563920
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bond-lab/wnja/d2caab03eefb0c9ed54d5b090452f91bb5c8ed95/docs/license.txt",
+          "path": "license.txt",
+          "note": "ライセンス全文（配布物に必ず同梱する）",
+          "sha256": "6db402a0e02a4f28313d5e49af791ba1a1a80f70c175ac3310aeefd3c3e8c761",
+          "bytes": 1817
+        },
+        {
+          "url": "https://github.com/bond-lab/wnja/releases/download/v1.1/wnjpn-def.tab.gz",
+          "path": "wnjpn-def.tab.gz",
+          "note": "v1.1: 英語定義と日本語定義の対訳 135,692 組",
+          "on_demand": true,
+          "sha256": "e55f322ed5ac203b134dbe6e056163b98de9264a9d025b02c876b966ac4d8713",
+          "bytes": 7771473
+        },
+        {
+          "url": "https://github.com/bond-lab/wnja/releases/download/v1.1/wnjpn-exe.tab.gz",
+          "path": "wnjpn-exe.tab.gz",
+          "note": "v1.1: 英語例文と日本語訳 48,276 組（誤訳が多いので参照のみ）",
+          "on_demand": true,
+          "sha256": "736f0b398a093f56466bd5357d368f4b45c6b108d1413d75aafe10e56b02d2e8",
+          "bytes": 2120624
+        },
+        {
+          "url": "https://github.com/bond-lab/wnja/releases/download/v1.1/wnjpn-ok.tab.gz",
+          "path": "wnjpn-ok.tab.gz",
+          "note": "v1.1: 概念 ID と日本語の語の対応表（WordNet 3.0 の ID で結合しやすい）",
+          "on_demand": true,
+          "sha256": "770a3779425b8565d52db9900b49f2ded6526f71b3b996b8f78fb58b5cf52459",
+          "bytes": 1079974
+        },
+        {
+          "url": "https://wordnetcode.princeton.edu/3.0/WNdb-3.0.tar.gz",
+          "path": "WNdb-3.0.tar.gz",
+          "note": "Princeton WordNet 3.0 本体（WordNet ライセンス。各ファイルの先頭に許諾文がある）",
+          "on_demand": true,
+          "sha256": "658b1ba191f5f98c2e9bae3e25c186013158f30ef779f191d2a44e5d25046dc8",
+          "bytes": 10518425
+        }
+      ]
+    },
+    {
+      "id": "freedict-eng-jpn",
+      "category": "gloss",
+      "tier": "B",
+      "role": "supplement",
+      "title": "FreeDict English–Japanese (eng-jpn) 2026.12.07",
+      "authors": "Wiktionary contributors; Karl Bartel (WikDict); FreeDict",
+      "homepage": "https://freedict.org/",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0",
+      "copyright": "2002-2026 Wiktionary contributors; 2014-2026 Karl Bartel (WikDict)",
+      "license_evidence": {
+        "quote": "Copyright (C) 2002-2026 Wiktionary contributors\nCopyright (C) 2014-2026 Karl Bartel (WikDict)\nLicensed under the Creative Commons Attribution-ShareAlike 4.0 International license",
+        "url": "https://download.freedict.org/dictionaries/eng-jpn/2026.12.07/freedict-eng-jpn-2026.12.07.src.tar.xz"
+      },
+      "summary_ja": "英語版ウィクショナリーの訳語表から作られた英和辞書（40,269 項目、TEI XML）。英語の品詞と「どの語義の訳か」を示す英語ラベルが付いているので、語義の対応づけがしやすい。TSL の 75.8% を収録。",
+      "attribution": "FreeDict English–Japanese dictionary (eng-jpn) 2026.12.07, built by WikDict (Karl Bartel, https://www.wikdict.com/) from Wiktionary via DBnary; Copyright Wiktionary contributors and Karl Bartel; licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); https://freedict.org/. Authors of each entry: page history on en.wiktionary.org. Unmodified.",
+      "notes_ja": [
+        "ライセンス表示は TEI ヘッダ（上の引用）にある。アーカイブ内の `COPYING` は CC BY-SA 3.0 の条文（古い雛形）で、ヘッダの 4.0 と食い違っている。元のウィクショナリーの文章は 2023 年 6 月以降 CC BY-SA 4.0。",
+        "訳語は正確だが疎（tentative, incur, shipment, lease, impact などが未収録）。日本語版ウィクショナリーと合わせると TSL の 93% に届く。",
+        "ウィクショナリー由来の内容を表示するときは、各語の項目ページ（履歴に執筆者がある）へのリンクを添えるのが定石。"
+      ],
+      "files": [
+        {
+          "url": "https://download.freedict.org/dictionaries/eng-jpn/2026.12.07/freedict-eng-jpn-2026.12.07.src.tar.xz",
+          "path": "freedict-eng-jpn-2026.12.07.src.tar.xz",
+          "note": "TEI XML ソース（eng-jpn.tei、展開後 約19 MB）",
+          "sha256": "a30ab08c2e60021bff93cb2e63c64ec74d7492ab02f3fd8f22f38d7f1d5ede6e",
+          "bytes": 1661960
+        }
+      ]
+    },
+    {
+      "id": "jmdict",
+      "category": "gloss",
+      "tier": "B",
+      "role": "core",
+      "title": "JMdict（英語語釈版）",
+      "authors": "Electronic Dictionary Research and Development Group (EDRDG); Jim Breen ほか",
+      "homepage": "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0（EDRDG ライセンス。追加条件あり）",
+      "copyright": "Electronic Dictionary Research and Development Group",
+      "license_evidence": {
+        "quote": "The dictionary files are made available under a Creative Commons Attribution-ShareAlike Licence (V4.0). […] For smartphone and tablet apps, acknowledgement must be made, e.g. on a separate screen accessed from a menu, such as one labelled \"About\", \"Sources\", etc. […] there must be a procedure for regular updating of the data from the most recent versions available. […] Users of material from the files must NOT claim copyright over that material.",
+        "url": "https://www.edrdg.org/edrdg/licence.html"
+      },
+      "summary_ja": "日本語→英語の大規模辞書（約 22 万項目・英語語釈 44.7 万件）。英語語釈を逆引きすると英→日の訳語候補が得られ、TSL の見出し語の 94.1% に届く。来歴が最も明確な大規模ソースで、和訳づくりの背骨になる。",
+      "attribution": "This project uses the JMdict/EDICT dictionary files. These files are the property of the Electronic Dictionary Research and Development Group, and are used in conformance with the Group's licence (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/). https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project — https://www.edrdg.org/edrdg/licence.html",
+      "notes_ja": [
+        "EDRDG の条件：アプリでは About / Sources などの画面で謝辞を表示する（起動画面だけでは不十分）、最新版へ定期的に更新する手順を用意する、ファイルの内容に著作権を主張しない。`tools/fetch_sources.py` が更新手順に当たる。",
+        "毎日再生成される URL なので同梱せず「要取得・随時更新」にしている。取得した版のハッシュは `--update-lock` で記録し直す。",
+        "逆引きした訳語は日本語として正しいが、そのままでは並び順が悪い（comply→承る、deadline→日 が先頭に来るなど）。優先度タグ（ichi1 / news1 / nfXX）と語義番号で順位づけし、人の手で学習者向けの語釈に整える必要がある。英語側の品詞はない。",
+        "例文つき版（`JMdict_e_examp.gz`）は使わない。Tatoeba / 田中コーパス由来の例文が埋め込まれており、別ライセンス（CC BY 2.0 FR）で、市販書由来の文が混じっている（`sources/tatoeba/SOURCE.md` 参照）。"
+      ],
+      "files": [
+        {
+          "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+          "path": "JMdict_e.gz",
+          "note": "JMdict XML（英語語釈のみ、UTF-8）",
+          "on_demand": true,
+          "mutable": true,
+          "sha256": "48c0b5b0c0613dda6625ffef45ea813d503d5dc5e820bb50cf1d136066773000",
+          "bytes": 10649423
+        }
+      ]
+    },
+    {
+      "id": "jawiktionary",
+      "category": "gloss",
+      "tier": "B",
+      "role": "core",
+      "title": "日本語版ウィクショナリーの英語項目（kaikki.org 抽出データ）",
+      "authors": "日本語版ウィクショナリーの執筆者; 抽出: Tatu Ylonen (wiktextract / kaikki.org)",
+      "homepage": "https://kaikki.org/jawiktionary/",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0（GFDL とのデュアル。CC BY-SA 4.0 を選ぶ）",
+      "copyright": "Wiktionary contributors",
+      "license_evidence": {
+        "quote": "日本語版ウィクショナリーの文書は、原則として、「クリエイティブ・コモンズ 表示-継承 4.0 国際 ライセンス」（CC BY-SA 4.0）と「GNU フリー文書利用許諾」（GFDL）に基づき使用許諾されています。",
+        "url": "https://ja.wiktionary.org/wiki/Wiktionary:%E8%91%97%E4%BD%9C%E6%A8%A9"
+      },
+      "summary_ja": "英単語を日本語で解説した項目（72,720 項目・58,236 語）を機械可読にしたもの。英語の品詞ごとに短い日本語の語釈が並ぶ、来歴の明確なソースでは唯一の形式。TSL の 80.1% に項目がある。英語の成句 981 項目・句動詞 418 項目の和訳も含む。",
+      "attribution": "Japanese glosses from Japanese Wiktionary (https://ja.wiktionary.org/), © Wiktionary contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); authors are listed in each entry's page history at https://ja.wiktionary.org/wiki/<word>. Extracted with wiktextract (Tatu Ylonen) via https://kaikki.org/jawiktionary/.",
+      "notes_ja": [
+        "全言語分で 67 MB、週1回ほど再生成されるので同梱せず「要取得・随時更新」。`lang_code` が `en` の行だけを使う。",
+        "語釈は自然で正確だが、活用形だけのスタブ項目が多く、抜けもある（feasible, reimburse, itinerary など）。FreeDict・JMdict・日本語 WordNet と重ねると TSL の 99.2% に届く。",
+        "来歴に疑義のある EJDict からの転記は見当たらなかった（長めの語釈 18,656 件のうち類似は 1.9%、いずれも定型文）。",
+        "表示するときは各語の項目ページへのリンクを添える。"
+      ],
+      "files": [
+        {
+          "url": "https://kaikki.org/jawiktionary/raw-wiktextract-data.jsonl.gz",
+          "path": "raw-wiktextract-data.jsonl.gz",
+          "note": "日本語版ウィクショナリー全言語の抽出データ（JSONL、展開後 約440 MB）",
+          "on_demand": true,
+          "mutable": true,
+          "sha256": "d3931547868727cb7ab19e4c31043b91282a0147b983747fec87430efb018619",
+          "bytes": 66669002
+        }
+      ]
+    },
+    {
+      "id": "mgsl",
+      "category": "gloss",
+      "tier": "B",
+      "role": "reference",
+      "title": "mGSL（marmooo's General Service List）",
+      "authors": "marmooo",
+      "homepage": "https://github.com/marmooo/mGSL",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0（頻度は Google Books Ngram 由来＝CC BY 3.0）",
+      "copyright": "marmooo",
+      "license_evidence": {
+        "quote": "## License\nCC-BY-SA-4.0",
+        "url": "https://raw.githubusercontent.com/marmooo/mGSL/5c7084443c985fc59fc4cbdb278da24fe9ac8548/README.md"
+      },
+      "summary_ja": "Google Books の頻度順に並べた英語の見出し語 31,327 語に、短い和訳を1–3個付けた一覧。TSL の 98.4% を含み、和訳の第2の意見や頻度順位の参考になる。",
+      "attribution": "mGSL (marmooo's General Service List) by marmooo, https://github.com/marmooo/mGSL (commit 5c70844), licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Word counts derive from the Google Books Ngram Corpus (CC BY 3.0) via marmooo/google-ngram-small-en; lemmatisation uses AGID (Kevin Atkinson).",
+      "notes_ja": [
+        "和訳の出所が文書化されていない。2025 年 3 月までの版は和訳の 77.5% が「ANC単語頻度準拠 英和辞典」由来（その語釈は著作権を留保している GENE95 とほぼ重なる）、20.8% が EJDict 由来だった。2025-08-24 に和訳ファイルが丸ごと差し替えられ、現在の版は旧版とほとんど一致しない（機械生成とみられる）が、方法の説明はない。",
+        "このため同梱せず参照用にしている。使う場合は必ずこのコミットの `dist/` だけを取り、古いコミットや履歴全体を取り込まない。",
+        "和訳は1語義のみで品詞がなく、ずれもある（submission→服従、deduction→推論、invoice→請求書|書類）。JMdict やウィクショナリーと食い違うときはそちらを優先する。",
+        "`mGSL.lemmatized.lst` は和訳を含まない頻度データ（Google Books Ngram 由来なので扱いは CC BY 3.0 相当）。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/marmooo/mGSL/5c7084443c985fc59fc4cbdb278da24fe9ac8548/dist/mGSL.csv",
+          "path": "mGSL.csv",
+          "note": "見出し語と和訳（`lemma,訳1|訳2`）。31,327 行",
+          "on_demand": true,
+          "sha256": "bd7929db916ad8f7d21e2bb5c61b72f0b3a1091a0c2c8122319279acc5654cea",
+          "bytes": 744179
+        },
+        {
+          "url": "https://raw.githubusercontent.com/marmooo/mGSL/5c7084443c985fc59fc4cbdb278da24fe9ac8548/dist/mGSL.lemmatized.lst",
+          "path": "mGSL.lemmatized.lst",
+          "note": "見出し語と出現数。60,458 行",
+          "on_demand": true,
+          "sha256": "eec9bdd632f482a2fdbb0d3d0c1067e8da4f21b1f0539d445be86f5a427d05e8",
+          "bytes": 895777
+        },
+        {
+          "url": "https://raw.githubusercontent.com/marmooo/mGSL/5c7084443c985fc59fc4cbdb278da24fe9ac8548/LICENSE",
+          "path": "LICENSE",
+          "note": "CC BY-SA 4.0 の条文",
+          "on_demand": true,
+          "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39",
+          "bytes": 20137
+        },
+        {
+          "url": "https://raw.githubusercontent.com/marmooo/mGSL/5c7084443c985fc59fc4cbdb278da24fe9ac8548/README.md",
+          "path": "README.md",
+          "note": "ライセンスと頻度データの出典",
+          "on_demand": true,
+          "sha256": "1f79f3b83ca5ee2f75ee7df0b3fcf6566ea76096422ade3e96d5904156c58ed9",
+          "bytes": 2007
+        }
+      ]
+    },
+    {
+      "id": "oanc-37k",
+      "category": "gloss",
+      "tier": "A",
+      "role": "reference",
+      "title": "OANC_37k（3.7万語の和訳・例文つきリスト）",
+      "authors": "kokuren333",
+      "homepage": "https://github.com/kokuren333/OANC_37k",
+      "license": "PDDL-1.0",
+      "license_name": "ODC-PDDL 1.0（パブリックドメイン提供）",
+      "copyright": "kokuren333",
+      "license_evidence": {
+        "quote": "**ライセンス**: ODC-PDDL\n**語義や例文**: 部分的に AI (Gemini) を用いて生成",
+        "url": "https://raw.githubusercontent.com/kokuren333/OANC_37k/b5e54bd259c38e4ad016742413c386b511cdc036/README.md"
+      },
+      "summary_ja": "Open American National Corpus に出てくる語形 37,308 個に、推定 CEFR レベル・和訳・英文例・その和訳を付けた表。条件が最もゆるい（表示不要・改変可）英和データで、和訳や例文の下書き・照合に使える。",
+      "attribution": "OANC_37k word list by kokuren333, https://github.com/kokuren333/OANC_37k (commit b5e54bd), released under the ODC Public Domain Dedication and License (credit not required; given as a courtesy). Glosses, levels and example sentences were generated with Google Gemini; vocabulary from the Open American National Corpus (https://anc.org/).",
+      "notes_ja": [
+        "和訳・例文・CEFR レベルは LLM（Gemini）の出力で、人の校閲はない。README は「部分的に AI を用いて生成」とだけ書いており、残りの作り方は説明されていない。作者の解説記事では、辞書サイトのスクレイピングはライセンス上の理由で避けたとしている。",
+        "CEFR レベルはモデルの推定で、Cambridge などの公式データではない。頻度の列はなく、並びはレベル別。",
+        "見出しは原形でなく語形（42% が -s / -ed / -ing で終わる）。重複 6 件、空欄のある行 12 件、分かち書きの誤り（literalminded など）がある。",
+        "和訳は1語義のみで、直訳や不整合がある。表示用の語釈にはせず、他のソースとの照合用にとどめる。音声ファイル（74,580 個）は対象外。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/kokuren333/OANC_37k/b5e54bd259c38e4ad016742413c386b511cdc036/OANC_wordlist.csv",
+          "path": "OANC_wordlist.csv",
+          "note": "word, CEFR, Japanese, Example, Example_JP。37,308 行",
+          "on_demand": true,
+          "sha256": "8356d8822172e59514fb0938bc1d1d0909bd7979f5b5176c001c60a2101f4e50",
+          "bytes": 5257750
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kokuren333/OANC_37k/b5e54bd259c38e4ad016742413c386b511cdc036/LISENCE.txt",
+          "path": "LISENCE.txt",
+          "note": "PDDL の条文（上流のファイル名の綴りのまま）",
+          "on_demand": true,
+          "sha256": "9e7cf72f10804341e203ae773cd5080e412a52f20a9f6f324b9fd7ce90c693f9",
+          "bytes": 15798
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kokuren333/OANC_37k/b5e54bd259c38e4ad016742413c386b511cdc036/README.md",
+          "path": "README.md",
+          "note": "ライセンスと生成方法の記載",
+          "on_demand": true,
+          "sha256": "fe2e20e528462cac7a48c13bfaf3c220e106b12aa7cd196a85385564c562f036",
+          "bytes": 1314
+        }
+      ]
+    },
+    {
+      "id": "jec-basic-sentences",
+      "category": "sentences",
+      "tier": "C",
+      "role": "supplement",
+      "title": "日英中基本文データ（JEC Basic Sentence Data）v1-3",
+      "authors": "京都大学 黒橋・河原研究室（日本語）; NICT マスタープロジェクト多言語翻訳研究室（英語・中国語）",
+      "homepage": "https://nlp.ist.i.kyoto-u.ac.jp/index.php?%E6%97%A5%E8%8B%B1%E4%B8%AD%E5%9F%BA%E6%9C%AC%E6%96%87%E3%83%87%E3%83%BC%E3%82%BF",
+      "license": "CC-BY-3.0",
+      "license_name": "CC BY 3.0 Unported",
+      "copyright": "Kurohashi-Kawahara Laboratory, Kyoto University (Japanese); MASTAR Project Multilingual Translation Laboratory, NICT (English and Chinese)",
+      "license_evidence": {
+        "quote": "日本語基本文データの著作権は京都大学黒橋・河原研究室にあり、英語中国語基本文データの著作権はNICTマスタープロジェクト多言語翻訳研究室にある。両者は、Creative Commons Attribution 3.0 Unportedで利用可能である。",
+        "url": "https://nlp.ist.i.kyoto-u.ac.jp/index.php?%E6%97%A5%E8%8B%B1%E4%B8%AD%E5%9F%BA%E6%9C%AC%E6%96%87%E3%83%87%E3%83%BC%E3%82%BF"
+      },
+      "summary_ja": "日本語の基本文 5,304 文と、その英訳・中国語訳。大学と研究機関が作成した、来歴の明確な日英対訳文。単純な文型の手本になる（TSL の語は 906 文・436 語に出てくる）。",
+      "attribution": "JEC Basic Sentence Data (日英中基本文データ) v1-3. Japanese sentences © Kurohashi-Kawahara Laboratory, Kyoto University; English and Chinese translations © MASTAR Project Multilingual Translation Laboratory, NICT. Licensed under CC BY 3.0 Unported (https://creativecommons.org/licenses/by/3.0/). Source: https://nlp.ist.i.kyoto-u.ac.jp/index.php?日英中基本文データ. Unmodified.",
+      "notes_ja": [
+        "CC BY 3.0 は GPL には取り込めないので、このディレクトリのまま独立させておく（[docs/licensing.md](../../docs/licensing.md) 参照）。",
+        "文は「彼が…」で始まる枠組み的なものが多く、536 文は名詞句の代わりに X を置いたひな形。日本語は句点なし。",
+        "抜き取り 40 文はおおむね正確だが、英訳の誤りが 3 件あった。例文として見せるなら人の確認が要る。"
+      ],
+      "files": [
+        {
+          "url": "https://nlp.ist.i.kyoto-u.ac.jp/index.php?plugin=attach&refer=%E6%97%A5%E8%8B%B1%E4%B8%AD%E5%9F%BA%E6%9C%AC%E6%96%87%E3%83%87%E3%83%BC%E3%82%BF&openfile=JEC_basic_sentence_v1-3.zip",
+          "path": "JEC_basic_sentence_v1-3.zip",
+          "note": "README.txt（ライセンス）と JEC_basic_sentence_v1-3.xls（id, 日本語, 英語, 中国語）",
+          "sha256": "f15379cb2c6cc49d1fc6f8b6f060b10972d6e873e4e73f68ca9b939c098cfaee",
+          "bytes": 426035
+        }
+      ]
+    },
+    {
+      "id": "onet",
+      "category": "sentences",
+      "tier": "A",
+      "role": "supplement",
+      "title": "O*NET 31.1 Database（職務記述）",
+      "authors": "U.S. Department of Labor, Employment and Training Administration (USDOL/ETA); National Center for O*NET Development",
+      "homepage": "https://www.onetcenter.org/database.html",
+      "license": "CC-BY-4.0",
+      "license_name": "CC BY 4.0",
+      "copyright": "U.S. Department of Labor, Employment and Training Administration",
+      "license_evidence": {
+        "quote": "Except as noted below, the content of the O*NET 31.1 Database is licensed under a Creative Commons Attribution 4.0 International License. You are free to copy or adapt the information from this database, as long as you: credit the O*NET 31.1 Database and the U.S. Department of Labor, Employment and Training Administration as the original source, link to the license, and indicate where any changes were made to the original.",
+        "url": "https://www.onetcenter.org/license_db.html"
+      },
+      "summary_ja": "米国の職業データベースのうち、職務内容を1文で記述した 18,838 件と 1,016 職種の説明。「schedule appointments」「match order forms with invoices」のような職場の動詞＋目的語の実例が豊富で、調べた英文ソースの中で TOEIC 的な語の密度が最も高かった（5.3%）。",
+      "attribution": "Includes information from the O*NET 31.1 Database (https://www.onetcenter.org/database.html) by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the CC BY 4.0 license (https://creativecommons.org/licenses/by/4.0/). O*NET® is a trademark of USDOL/ETA. Unmodified.",
+      "notes_ja": [
+        "改変して使う場合は、公式の定型文に沿って「[プロジェクト名] has modified all or some of this information. USDOL/ETA has not approved, endorsed, or tested these modifications.」を添える。",
+        "O*NET® は商標。形容詞として使い（「O*NET data」）、複数形・所有格にしない。版番号を示す。",
+        "記述は命令形の断片（主語なし）で、事務・販売・物流・サービス以外の職種（建設、医療など）も多い。コロケーションの採集元や例文の素材として使い、職種で絞り込む。",
+        "ライセンスの対象はダウンロード用のデータベースファイルで、サイト上の他のコンテンツは別。"
+      ],
+      "files": [
+        {
+          "url": "https://www.onetcenter.org/dl_files/database/db_31_1_csv/task_statements.csv",
+          "path": "task_statements.csv",
+          "note": "O*NET-SOC Code, Title, Task ID, Task, Task Type, Incumbents Responding, Date, Domain Source。18,838 行",
+          "sha256": "f1513c52e88dc29d6e9dcd6ce8838aed6e57aaecf1d7c835bf23a5191549290b",
+          "bytes": 3461377
+        },
+        {
+          "url": "https://www.onetcenter.org/dl_files/database/db_31_1_csv/occupation_data.csv",
+          "path": "occupation_data.csv",
+          "note": "職種コード, 名称, 説明。1,016 行",
+          "sha256": "a09eae1d6609686e44e05b7290993a1c8b523d8ca224bc0eedc194c855c3ee02",
+          "bytes": 268030
+        }
+      ]
+    },
+    {
+      "id": "plainlanguage-gov",
+      "category": "sentences",
+      "tier": "A",
+      "role": "supplement",
+      "title": "plainlanguage.gov「Use simple words and phrases」（硬い語→平易な語の対照表）",
+      "authors": "Plain Language Action and Information Network (PLAIN); U.S. General Services Administration",
+      "homepage": "https://github.com/GSA/plainlanguage.gov",
+      "license": "CC0-1.0",
+      "license_name": "CC0 1.0（米国内はパブリックドメイン）",
+      "copyright": "U.S. General Services Administration (public domain)",
+      "license_evidence": {
+        "quote": "As a work of the United States Government, this project is in the public domain within the United States. Additionally, we waive copyright and related rights in the work worldwide through the CC0 1.0 Universal public domain dedication.",
+        "url": "https://raw.githubusercontent.com/GSA/plainlanguage.gov/fd7694740f19c0ed20ed71c2dd1dc92699e920fa/LICENSE.md"
+      },
+      "summary_ja": "米国政府の平易な英語ガイドラインにある「Don't say | Say」表（237 組。accomplish → carry out, do など）。硬い語と平易な語の言い換えの組で、TOEIC Part 7 型の言い換え問題や語注の素材になる。",
+      "attribution": "Federal Plain Language Guidelines, plainlanguage.gov (Plain Language Action and Information Network; U.S. General Services Administration), https://github.com/GSA/plainlanguage.gov, commit fd76947. Public domain in the United States; CC0 1.0 Universal worldwide (https://creativecommons.org/publicdomain/zero/1.0/). No endorsement implied. Unmodified.",
+      "notes_ja": [
+        "CC0 が及ぶのは機関が書いたページ。同じリポジトリの `_pages/resources/` には第三者の著作（オーウェルのエッセイ、許諾つき転載の論文など）が含まれるので取り込まない。ここに収録したのは `_pages/guidelines/` の1ページだけ。",
+        "サイトは廃止され（digital.gov へ転送）、このリポジトリが保存版になっている。",
+        "ガイドライン全体（50 ページ、約 171 KB）も同じ条件で使える。必要なら上流リポジトリの `_pages/guidelines/` を取得する。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/GSA/plainlanguage.gov/fd7694740f19c0ed20ed71c2dd1dc92699e920fa/_pages/guidelines/words/use-simple-words-phrases.md",
+          "path": "use-simple-words-phrases.md",
+          "note": "「Don't say | Say」表（237 行）を含む Markdown",
+          "sha256": "cede672a89387c9041ad755e8b1241ec769388103fe012a2d40abc1cd341c452",
+          "bytes": 6204
+        },
+        {
+          "url": "https://raw.githubusercontent.com/GSA/plainlanguage.gov/fd7694740f19c0ed20ed71c2dd1dc92699e920fa/LICENSE.md",
+          "path": "LICENSE.md",
+          "note": "パブリックドメイン／CC0 の宣言",
+          "sha256": "30fd3d756ccb4bd0a88297a597f747a8430adde7d413847ae3446ba80fe3d8e0",
+          "bytes": 1353
+        }
+      ]
+    },
+    {
+      "id": "tatoeba",
+      "category": "sentences",
+      "tier": "C",
+      "role": "reference",
+      "title": "Tatoeba（英語–日本語の対訳文）",
+      "authors": "Tatoeba の投稿者（文ごとに異なる）",
+      "homepage": "https://tatoeba.org/en/downloads",
+      "license": "LicenseRef-CC-BY-2.0-FR",
+      "license_name": "CC BY 2.0 FR（一部の英文は CC0 1.0）",
+      "copyright": "Tatoeba contributors",
+      "license_evidence": {
+        "quote": "These files are released under CC BY 2.0 FR. [...] A part of our sentences are also available under CC0 1.0.",
+        "url": "https://tatoeba.org/en/downloads"
+      },
+      "summary_ja": "ボランティアによる例文と翻訳のコレクション（英日の対応 約 28 万組）。短い日常文が中心。条件つきで使えるが、古い部分に市販書由来の文が混じっているため、絞り込みが必須。",
+      "attribution": "Example sentences from the Tatoeba Project (https://tatoeba.org), licensed under CC BY 2.0 FR (https://creativecommons.org/licenses/by/2.0/fr/). Each row must give the Tatoeba sentence ID and the contributor's username; sentence page: https://tatoeba.org/sentences/show/<ID>.",
+      "notes_ja": [
+        "**古い対訳（文 ID が 330,000 以下、作成日なし）は使わない。** 田中コーパスから取り込まれた部分で、市販の単語帳の例文が混じっている。検証では、DUO 3.0 の例文として第三者の暗記カードに載っている 80 文のうち 25 文が、現行の英日対訳に一字一句そのまま見つかった。語の網羅率で文を選ぶと、重要語の詰まったそうした文がまさに選ばれてしまう。",
+        "田中コーパス自体（EDRDG が配布する `examples.utf.gz` や 2008 年のパブリックドメイン版 `examples_pd.gz`）、およびその派生（`marmooo/tanaka-corpus-plus`、`marmooo/graded-enja-corpus`、JMdict の例文つき版）も同じ文を含むので、例文の供給源にしない。EDRDG のページ自身が「多くの文は教科書に由来するようだ」と書いている。",
+        "使うなら次の条件で絞る：英日両方の文 ID が 330,000 より大きい、作成日がある、投稿者がいる、本文が EDRDG のファイルに無い。検証ではこの条件で 88,057 組（投稿者 2,613 人）が残り、うち TSL の語を含むのは 8,711 組だった。",
+        "CC BY 2.0 FR は GPL に取り込めない。同梱するなら独立したディレクトリにし、行ごとに文 ID と投稿者名を残す（利用規約 6.2: 作者名を示す場合に限り再利用できる）。古い文に付いている投稿者名は引き取り手であって作者ではない。",
+        "CC0 の文は英語 41,516 文あるが、日本語は 2 文しかなく、英日とも CC0 の対訳は 2 組だけ。英語だけの素材としては使える（投稿者 Cangarejo の 10,149 文は出所不明の長文なので除く）。",
+        "音声は別ライセンスで、英語音声の 98% が CC BY-NC-ND 3.0。使わない。"
+      ],
+      "files": [
+        {
+          "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_detailed.tsv.bz2",
+          "path": "eng_sentences_detailed.tsv.bz2",
+          "note": "英文: id, lang, text, username, 追加日, 更新日",
+          "on_demand": true,
+          "mutable": true,
+          "sha256": "78882e1309849bc7e58f3a5e3528588a64d51eb868f670a0ad04e11cf4b4fc62",
+          "bytes": 35058895
+        },
+        {
+          "url": "https://downloads.tatoeba.org/exports/per_language/jpn/jpn_sentences_detailed.tsv.bz2",
+          "path": "jpn_sentences_detailed.tsv.bz2",
+          "note": "日本語文（同じ形式）",
+          "on_demand": true,
+          "mutable": true,
+          "sha256": "4b4079757844ea2512d8bca1ee2348a8ba01f46cc1a7432b105c5349b4794c04",
+          "bytes": 4464127
+        },
+        {
+          "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng-jpn_links.tsv.bz2",
+          "path": "eng-jpn_links.tsv.bz2",
+          "note": "英文 ID と日本語文 ID の対応",
+          "on_demand": true,
+          "mutable": true,
+          "sha256": "3779a3bc566d15efd470206c9eb63521a981aa33a54617684c1d2eb3a9445205",
+          "bytes": 1437992
+        },
+        {
+          "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_CC0.tsv.bz2",
+          "path": "eng_sentences_CC0.tsv.bz2",
+          "note": "CC0 の英文（投稿者名なし）",
+          "on_demand": true,
+          "mutable": true,
+          "sha256": "5f618742ccf2485934b2f56573d6b4f61bc7a6ccc6e87e0c12ddb6a47f554cfa",
+          "bytes": 1288887
+        }
+      ]
+    },
+    {
+      "id": "ami-meeting-parallel",
+      "category": "sentences",
+      "tier": "A",
+      "role": "reference",
+      "title": "AMI Meeting Parallel Corpus（会議の英日対訳）",
+      "authors": "Matīss Rikters, Ryokan Ri, Tong Li, Toshiaki Nakazawa（東京大学）; 英語原文は AMI Meeting Corpus",
+      "homepage": "https://github.com/tsuruoka-lab/AMI-Meeting-Parallel-Corpus",
+      "license": "CC-BY-4.0",
+      "license_name": "CC BY 4.0",
+      "copyright": "2020 The University of Tokyo; AMI Meeting Corpus (University of Edinburgh and partners)",
+      "license_evidence": {
+        "quote": "Our dataset is released under the [Creative Commons Attribution-ShareAlike (CC BY 4.0) license](https://creativecommons.org/licenses/by/4.0/legalcode).",
+        "url": "https://raw.githubusercontent.com/tsuruoka-lab/AMI-Meeting-Parallel-Corpus/3f72877bf50b8ca83df79eb8d729e2dd5d79bea5/README.md"
+      },
+      "summary_ja": "製品企画会議の書き起こし（英語）に、職業翻訳者の日本語訳を付けた 24,000 組。来歴の明確な英日対訳のうち、職場の会議を扱う唯一のもの。会議で使う言い回しとその訳し方の参考になる。",
+      "attribution": "AMI Meeting Parallel Corpus, © 2020 The University of Tokyo (Rikters, Ri, Li and Nakazawa, WMT 2020), https://github.com/tsuruoka-lab/AMI-Meeting-Parallel-Corpus (commit 3f72877), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). English transcripts from the AMI Meeting Corpus (https://groups.inf.ed.ac.uk/ami/corpus/), CC BY 4.0.",
+      "notes_ja": [
+        "README の文言は「Attribution-ShareAlike (CC BY 4.0)」と紛らわしいが、リンク先・`LICENSE.md`・論文・元の AMI コーパスのいずれも CC BY 4.0。",
+        "話し言葉そのままで、43.5% が3語以下、32% にフィラー（um など）を含む。8–25 語でフィラーなしの文は 4,443 組だけで、それも断片が多い。例文としてそのまま見せるのには向かない。",
+        "姉妹データの Business Scene Dialogue コーパスは非営利限定（CC BY-NC-SA）なので使えない。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/tsuruoka-lab/AMI-Meeting-Parallel-Corpus/3f72877bf50b8ca83df79eb8d729e2dd5d79bea5/train.json",
+          "path": "train.json",
+          "note": "20,000 組（30 会議）",
+          "on_demand": true,
+          "sha256": "425625c2e432089902abd80b4768a734e7bcdd545167caa65572f908d5803a3d",
+          "bytes": 5616837
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tsuruoka-lab/AMI-Meeting-Parallel-Corpus/3f72877bf50b8ca83df79eb8d729e2dd5d79bea5/dev.json",
+          "path": "dev.json",
+          "note": "2,000 組",
+          "on_demand": true,
+          "sha256": "db46bbbc0847fab65d3b452050d51139ee2ea274587b044be64ba94940942b9d",
+          "bytes": 546524
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tsuruoka-lab/AMI-Meeting-Parallel-Corpus/3f72877bf50b8ca83df79eb8d729e2dd5d79bea5/test.json",
+          "path": "test.json",
+          "note": "2,000 組",
+          "on_demand": true,
+          "sha256": "bfd73fb7fee5b8ee12aa368a3e4149372ff0573975aee4d0a42cd81055d691af",
+          "bytes": 554417
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tsuruoka-lab/AMI-Meeting-Parallel-Corpus/3f72877bf50b8ca83df79eb8d729e2dd5d79bea5/LICENSE.md",
+          "path": "LICENSE.md",
+          "note": "CC BY 4.0 の条文",
+          "on_demand": true,
+          "sha256": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661",
+          "bytes": 18650
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tsuruoka-lab/AMI-Meeting-Parallel-Corpus/3f72877bf50b8ca83df79eb8d729e2dd5d79bea5/README.md",
+          "path": "README.md",
+          "note": "説明と引用方法",
+          "on_demand": true,
+          "sha256": "24e5a2902ee2fc77cb834a5a53dac0dbf3a5ef72d1a5abf456cf44ae91050f8e",
+          "bytes": 3039
+        }
+      ]
+    },
+    {
+      "id": "simple-wiktionary",
+      "category": "sentences",
+      "tier": "B",
+      "role": "supplement",
+      "title": "Simple English Wiktionary（kaikki.org 抽出データ）",
+      "authors": "Simple English Wiktionary の執筆者; 抽出: Tatu Ylonen (wiktextract / kaikki.org)",
+      "homepage": "https://kaikki.org/dictionary/rawdata.html",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0（GFDL とのデュアル）",
+      "copyright": "Wiktionary contributors",
+      "license_evidence": {
+        "quote": "The original texts of Wiktionary entries are dual-licensed to the public under both the Creative Commons Attribution-ShareAlike 4.0 International License (CC-BY-SA) and the GNU Free Documentation License (GFDL).",
+        "url": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights"
+      },
+      "summary_ja": "やさしい英語で書かれた辞書（62,247 項目）。平易な英英定義と、学習者向けの短い例文 25,492 文を含む。NGSL 公式の英英定義ファイルが使えない代わりの、来歴の明確な英英定義の供給源になる。",
+      "attribution": "Definitions and example sentences from Simple English Wiktionary (https://simple.wiktionary.org/) by Wiktionary contributors, extracted with Wiktextract (Tatu Ylonen; https://kaikki.org/dictionary/rawdata.html). Licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); each item links to its entry page.",
+      "notes_ja": [
+        "例文のうち出版物からの引用（quotation）は第三者の著作なので除く。種類が `example` のものだけを使い、年や著者名で始まるものも落とす。",
+        "URL は随時更新される。取得した版の日付とハッシュを記録する。",
+        "英語版ウィクショナリー本体（`enwiktionary` の項を参照）は例文の7割が文学・報道からの引用で、長い。"
+      ],
+      "files": [
+        {
+          "url": "https://kaikki.org/dictionary/downloads/simple/simple-extract.jsonl.gz",
+          "path": "simple-extract.jsonl.gz",
+          "note": "Simple English Wiktionary の抽出データ（JSONL）",
+          "on_demand": true,
+          "mutable": true,
+          "sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+          "bytes": 4726754
+        }
+      ]
+    },
+    {
+      "id": "communication-at-work",
+      "category": "sentences",
+      "tier": "A",
+      "role": "reference",
+      "title": "Communication at Work（ビジネス文書の教科書）",
+      "authors": "Jordan Smith（Algonquin College / eCampusOntario）",
+      "homepage": "https://ecampusontario.pressbooks.pub/communicationatwork/",
+      "license": "CC-BY-4.0",
+      "license_name": "CC BY 4.0（「特記なき限り」。一部の節は非営利限定の文章を含む）",
+      "copyright": "2019-2026 Jordan Smith",
+      "license_evidence": {
+        "quote": "Communication at Work Copyright © 2019-2026 by Jordan Smith, PhD is licensed under a Creative Commons Attribution 4.0 International License, except where otherwise noted.",
+        "url": "https://ecampusontario.pressbooks.pub/communicationatwork/"
+      },
+      "summary_ja": "メール・依頼状・クレーム対応・報告書などの書き方を扱う大学教科書（約 21 万語）。依頼・苦情・返信の文面の手本として、8.1 節と 8.2 節は TOEIC 的な語の密度が高い（約 9%）。",
+      "attribution": "'Communication at Work' by Jordan Smith, PhD (Algonquin College; eCampusOntario), © 2019-2026, https://ecampusontario.pressbooks.pub/communicationatwork/, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); sections 6.1, 7.1, 8.1 and 8.2 only.",
+      "notes_ja": [
+        "**本全体は取り込まない。** 48 節のうち 12 節（6.3, 7.2–7.4, 8.3, 8.4, 10.1, 10.2, 10.4, 11.1–11.3）は、非営利限定（CC BY-NC-SA）の『Business Communication for Success』を引用・転用しており、7.4 節では 8 語連続の一致が 1,072 か所あった。",
+        "非営利限定の出典を引いておらず重複も検出されなかった 6.1・7.1・8.1・8.2 節だけを参照する。",
+        "Pressbooks の書籍は「CC BY」表示でも章単位で別条件の文章が混じることがある。似た教科書（Business Communication for Success、Business Writing For Everyone など）は非営利限定。",
+        "書き出し URL は更新されることがある。"
+      ],
+      "files": [
+        {
+          "url": "https://ecampusontario.pressbooks.pub/communicationatwork/open/download?type=xhtml",
+          "path": "communication-at-work.xhtml",
+          "note": "全文（1ファイルの XHTML）。参照用",
+          "on_demand": true,
+          "mutable": true,
+          "sha256": "1825a4a183809d27706f4bb41e72064ab2a0d2236f28c966987dcd6d82d08ff4",
+          "bytes": 2133904
+        }
+      ]
+    },
+    {
+      "id": "voa-word-book",
+      "category": "sentences",
+      "tier": "A",
+      "role": "reference",
+      "title": "VOA Learning English Word Book",
+      "authors": "Voice of America (VOA Learning English)",
+      "homepage": "https://learningenglish.voanews.com/a/voa-word-book/6607229.html",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_name": "パブリックドメイン（米国政府の著作物。VOA 制作分のみ）",
+      "copyright": "Voice of America (public domain)",
+      "license_evidence": {
+        "quote": "All text, audio and video material produced exclusively by the Voice of America is in the public domain. Credit for any use of VOA material should be given to voanews.com, Voice of America, or VOA. However, voanews.com content may also contain text, video, audio, images, graphics, and other copyrighted material that is licensed for use in VOA programming only.",
+        "url": "https://learningenglish.voanews.com/p/6021.html"
+      },
+      "summary_ja": "英語学習者向け放送で使う基本語 約 1,540 語の、やさしい英語による定義集（品詞つき）。平易な定義文の書き方の手本になる。語彙はニュース寄りで、TOEIC との重なりは小さい。",
+      "attribution": "VOA Learning English Word Book (Voice of America, 2018 edition; PDF of 7 June 2022), https://learningenglish.voanews.com/a/voa-word-book/6607229.html. Text produced by the Voice of America is in the public domain; credit: VOA Learning English, learningenglish.voanews.com. Not endorsed by VOA.",
+      "notes_ja": [
+        "パブリックドメインなのは VOA が単独で制作した文章。PDF 内の図版やロゴ、記事中の通信社（AP / AFP / Reuters）由来の文章は対象外。PDF そのものは同梱せず、使うなら本文のテキストだけを抜き出す。",
+        "米国政府の著作物という扱いは米国法に基づくもので、全世界向けの明示的な放棄（CC0）ではない。",
+        "サイトは 2025 年 3 月以降更新が止まっている。必要なら早めに取得しておく。",
+        "同じ条件で使えるものに、慣用句の解説番組「Words and Their Stories」「English in a Minute」がある（VOA の筆者だけがクレジットされた記事に限る）。"
+      ],
+      "files": [
+        {
+          "url": "https://docs.voanews.eu/en-US-LEARN/2022/06/07/c4dbd6af-5f63-4f28-bc42-0bd175f4e4b4.pdf",
+          "path": "voa-learning-english-word-book.pdf",
+          "note": "Word Book の PDF（112 ページ）",
+          "on_demand": true,
+          "sha256": "63824b53549d50d01a889bcd3d74c69ef87f98b053405957ad2297cc5772b098",
+          "bytes": 14555286
+        }
+      ]
+    },
+    {
+      "id": "dante",
+      "category": "phrases",
+      "tier": "A",
+      "role": "core",
+      "title": "DANTE（Database of ANalysed Texts of English）",
+      "authors": "Foras na Gaeilge; Sue Atkins, Adam Kilgarriff, Michael Rundell (Lexicography MasterClass)",
+      "homepage": "https://github.com/lexicalcomputing/dante",
+      "license": "CC-BY-4.0",
+      "license_name": "CC BY 4.0",
+      "copyright": "Foras na Gaeilge",
+      "license_evidence": {
+        "quote": "The database was commissioned by Foras na Gaeilge who as the sole copyright holder released Dante in 2024 under the CC-BY license.",
+        "url": "https://raw.githubusercontent.com/lexicalcomputing/dante/975bcae6bfc541a21d7b7903a162e16a634ba0d6/README.md"
+      },
+      "summary_ja": "プロの辞書編集者がコーパスから作った英語の語彙データベース（見出し語 4.2 万、句動詞 約 2,900、成句 約 1.3 万、複合語 約 2.1 万）。語義ごとに短い定義・文型・コロケーション・分野ラベル（fin, bus-adm, comm, empl など）が付く。熟語・句動詞・コロケーションの目録を作るときの最良の土台。",
+      "attribution": "DANTE - Database of ANalysed Texts of English, © Foras na Gaeilge; designed by Sue Atkins, Adam Kilgarriff and Michael Rundell. Source: https://github.com/lexicalcomputing/dante (commit 975bcae; https://www.dantedictionary.com). Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+      "notes_ja": [
+        "**用例（`<EX>` 要素）は取り込まない。** 用例はウェブや新聞から取った無編集のコーパス文（約 64 万文）で、第三者の文章であり、ライセンスを出した Foras na Gaeilge が許諾できるものではない。使うのは見出し語・定義・文型・ラベル・コロケーションの一覧だけ。",
+        "本体（`dante.xml`、139 MB、Git LFS）は大きいので「要取得」。抜粋を公開するときは `<EX>` を削除してから。",
+        "CC BY 4.0 であることは、リポジトリの README・LICENSE・CITATION.cff、dantedictionary.com、EURALEX 2024 の発表要旨（Foras na Gaeilge の職員が共著）で一致している。forasnagaeilge.ie 自体には記載が見つからなかった。",
+        "頻度情報と日本語はない。頻度は別のデータ（Google Books Ngram、字幕コーパスの統計）で補う。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/lexicalcomputing/dante/975bcae6bfc541a21d7b7903a162e16a634ba0d6/README.md",
+          "path": "README.md",
+          "note": "ライセンスの記載と引用方法",
+          "sha256": "0ce0f029af787027d785930214eaa289bbbecb9f3951490deffad828bf1ac41f",
+          "bytes": 2976
+        },
+        {
+          "url": "https://raw.githubusercontent.com/lexicalcomputing/dante/975bcae6bfc541a21d7b7903a162e16a634ba0d6/LICENSE",
+          "path": "LICENSE",
+          "note": "CC BY 4.0 の条文",
+          "sha256": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661",
+          "bytes": 18650
+        },
+        {
+          "url": "https://raw.githubusercontent.com/lexicalcomputing/dante/975bcae6bfc541a21d7b7903a162e16a634ba0d6/CITATION.cff",
+          "path": "CITATION.cff",
+          "note": "引用情報（license: CC-BY-4.0）",
+          "sha256": "7673f6f3b4bec3f43f4ddf1963296f4ba67c3e9755dc819603285315a916f61b",
+          "bytes": 1583
+        },
+        {
+          "url": "https://media.githubusercontent.com/media/lexicalcomputing/dante/975bcae6bfc541a21d7b7903a162e16a634ba0d6/dante.xml",
+          "path": "dante.xml",
+          "note": "データベース本体（XML、UTF-8）",
+          "on_demand": true,
+          "sha256": "f10ad12d0543a136ab63e86e8f6ade350f05cd5b22fb3bda5ade0715e669785b",
+          "bytes": 138822981
+        }
+      ]
+    },
+    {
+      "id": "enwiktionary",
+      "category": "phrases",
+      "tier": "B",
+      "role": "supplement",
+      "title": "英語版ウィクショナリー（kaikki.org 抽出データ）",
+      "authors": "English Wiktionary の執筆者; 抽出: Tatu Ylonen (wiktextract / kaikki.org)",
+      "homepage": "https://kaikki.org/dictionary/English/index.html",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0（GFDL とのデュアル。CC BY-SA 4.0 を選ぶ）",
+      "copyright": "Wiktionary contributors",
+      "license_evidence": {
+        "quote": "This data is made available under the same licenses as Wiktionary - both CC-BY-SA and GFDL. See Wiktionary copyright page for more information.",
+        "url": "https://kaikki.org/dictionary/"
+      },
+      "summary_ja": "英語版ウィクショナリーを機械可読にしたもの。慣用句 10,697 項目（定義つき）、句動詞 5,184 ページ、前置詞句 3,171 ページのほか、各語の IPA（米・英）、活用形、派生語、類義語、日本語訳（一部）を含む。熟語の目録と英国式発音の供給源。",
+      "attribution": "Contains material from English Wiktionary (https://en.wiktionary.org/), © Wiktionary contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); extracted with Wiktextract (Tatu Ylonen, LREC 2022) via https://kaikki.org from the enwiktionary dump of 2026-10-01.",
+      "notes_ja": [
+        "例文のうち出版物からの引用（慣用句の部分集合では 22,115 件中 16,552 件）は第三者の著作なので除く。",
+        "慣用句の部分集合ファイルは kaikki.org で「非推奨」とされ、URL が変わる可能性がある。全体のダンプは 3 GB を超える（`https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz`）。",
+        "俗語・卑語・古い表現が多いので、頻度と分野で絞り込む必要がある。日本語訳が付くのは慣用句 772 項目だけで、質にばらつきがある。",
+        "IPA の地域タグには誤りや抜けがある。リンクされている音声ファイルは1件ごとに別ライセンス。",
+        "kaikki.org の後処理済みファイルは「他のソースのデータを統合」とあるので、厳密にはダンプ（raw）のほうが来歴が単純。"
+      ],
+      "files": [
+        {
+          "url": "https://kaikki.org/dictionary/English/tags/93/idiomatic/kaikki.org-dictionary-English-tag-idiomatic.jsonl",
+          "path": "kaikki.org-dictionary-English-tag-idiomatic.jsonl",
+          "note": "慣用句タグの付いた英語項目 10,697 件（JSONL）",
+          "on_demand": true,
+          "mutable": true,
+          "sha256": "c5fb187977e5d152563ca3e35df499d0f0f08db10ae30212012ce74b7ee2a99e",
+          "bytes": 41024665
+        },
+        {
+          "url": "https://kaikki.org/dictionary/English/pos-prep_phrase/kaikki.org-dictionary-English-by-pos-prep_phrase.jsonl",
+          "path": "kaikki.org-dictionary-English-by-pos-prep_phrase.jsonl",
+          "note": "前置詞句の項目（JSONL）",
+          "on_demand": true,
+          "mutable": true,
+          "sha256": "0b21d63434f1a2ad9e0cc6718c2bf3a36de90ff3a11174464d8e84e367922ed3",
+          "bytes": 7820044
+        }
+      ]
+    },
+    {
+      "id": "mwe-concreteness",
+      "category": "phrases",
+      "tier": "A",
+      "role": "supplement",
+      "title": "Concreteness ratings for 62,000 English multiword expressions",
+      "authors": "Emiko J. Muraki, Summer Abdalla, Marc Brysbaert, Penny M. Pexman",
+      "homepage": "https://osf.io/ksypa/",
+      "license": "CC-BY-4.0",
+      "license_name": "CC BY 4.0（OSF プロジェクトのライセンス設定）",
+      "copyright": "Emiko J. Muraki, Summer Abdalla, Marc Brysbaert and Penny M. Pexman",
+      "license_evidence": {
+        "quote": "CC-By Attribution 4.0 International",
+        "url": "https://api.osf.io/v2/nodes/ksypa/?embed=license"
+      },
+      "summary_ja": "英語の複合表現（複合語・句動詞・慣用句など）約 6.2 万件の具体性評定。「評定者のうち何人がその表現を知らなかったか」（N_Unknown）の列があり、母語話者にもなじみの薄い表現を落とすフィルタとして使える。",
+      "attribution": "Muraki, E. J., Abdalla, S., Brysbaert, M., & Pexman, P. M. (2023). Concreteness ratings for 62,000 English multiword expressions. Behavior Research Methods, 55, 2522-2531. https://doi.org/10.3758/s13428-022-01912-6. Data: https://osf.io/ksypa/, licensed under CC BY 4.0.",
+      "notes_ja": [
+        "ライセンスは OSF のプロジェクト設定で確認した。論文自体は CC ライセンスではなく、データのライセンスにも触れていない。",
+        "表現の一覧は「無料で入手できる辞書、学習用の表現リスト、n-gram の頻度表など」から集めたとあり、出典は特定されていない（一覧は文字列のみで、定義は含まない）。",
+        "osf.io はスクリプトからの取得を拒否する（HTTP 403）ので、ブラウザで取得する。このため今回はハッシュ値を記録できていない。"
+      ],
+      "files": [
+        {
+          "url": "https://osf.io/download/he4dv/",
+          "path": "MultiwordExpression_Concreteness_Ratings.csv",
+          "note": "Expression, Mean_C, SD_C, N_Rate, N_Unknown",
+          "on_demand": true,
+          "manual": true,
+          "bytes": 2995806
+        }
+      ]
+    },
+    {
+      "id": "opensubs-collocations",
+      "category": "phrases",
+      "tier": "A",
+      "role": "reference",
+      "title": "opensubs-collocations（字幕コーパスのコロケーション統計）",
+      "authors": "vladvlasov256（Hugging Face）",
+      "homepage": "https://huggingface.co/datasets/vladvlasov256/opensubs-collocations",
+      "license": "CC-BY-4.0",
+      "license_name": "CC BY 4.0（公開者による表示）",
+      "copyright": "vladvlasov256",
+      "license_evidence": {
+        "quote": "CC-BY 4.0 (following OpenSubtitles licensing).",
+        "url": "https://huggingface.co/datasets/vladvlasov256/opensubs-collocations/raw/d051fefa5b85c9ffe6882eace8a1abe5543ee730/README.md"
+      },
+      "summary_ja": "映画・ドラマ字幕 約 1 億行から抽出した英語の2語の組 15,000 件（動詞＋前置詞／副詞、形容詞＋名詞、動詞＋名詞が各 5,000）と、出現数・PMI。話し言葉での句動詞・コロケーションの頻度順位の目安になる。",
+      "attribution": "OpenSubtitles Collocations (English) by Hugging Face user vladvlasov256, https://huggingface.co/datasets/vladvlasov256/opensubs-collocations, licensed under CC BY 4.0. Statistics derived from OPUS OpenSubtitles v2018 (P. Lison and J. Tiedemann, 2016; http://www.opensubtitles.org/).",
+      "notes_ja": [
+        "公開者は「OpenSubtitles のライセンスに従う」と書いているが、OPUS / OpenSubtitles は CC ライセンスを出していない（OPUS は opensubtitles.org へのリンクを求め、「テキストは当方の所有物ではない」としている）。配布されているのは語の組の統計だけで字幕の文章は含まれないが、根拠の説明は正確でないので参照用にとどめる。",
+        "上位は良質（come on, look for, take care, pay attention）だが、下位は OCR や解析の誤りが多い。出現数で足切りして使う。",
+        "「動詞＋前置詞」（listen to など）と本来の句動詞が混ざっている。"
+      ],
+      "files": [
+        {
+          "url": "https://huggingface.co/datasets/vladvlasov256/opensubs-collocations/resolve/d051fefa5b85c9ffe6882eace8a1abe5543ee730/data/en.jsonl",
+          "path": "en.jsonl",
+          "note": "英語の2語の組 15,000 行（JSONL）",
+          "on_demand": true,
+          "sha256": "0dd34e1644cbf84808a2566e445653ce0428f16b437b7515ecb518b65459ed6c",
+          "bytes": 1781069
+        },
+        {
+          "url": "https://huggingface.co/datasets/vladvlasov256/opensubs-collocations/raw/d051fefa5b85c9ffe6882eace8a1abe5543ee730/README.md",
+          "path": "README.md",
+          "note": "データセットカード（ライセンスと抽出方法）",
+          "on_demand": true,
+          "sha256": "850253608b8404593f0d1b430e322ece77a7347149a92b79e0a75f3527869892",
+          "bytes": 3099
+        }
+      ]
+    },
+    {
+      "id": "wordfreq",
+      "category": "level",
+      "tier": "B",
+      "role": "core",
+      "title": "wordfreq（英語の語頻度データ）",
+      "authors": "Robyn Speer",
+      "homepage": "https://github.com/rspeer/wordfreq",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0（データ）/ Apache-2.0（コード）",
+      "copyright": "Robyn Speer",
+      "license_evidence": {
+        "quote": "`wordfreq` is freely redistributable under the Apache license (see `LICENSE.txt`), and it includes data files that may be redistributed under a Creative Commons Attribution-ShareAlike 4.0 license (<https://creativecommons.org/licenses/by-sa/4.0/>).",
+        "url": "https://raw.githubusercontent.com/rspeer/wordfreq/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md"
+      },
+      "summary_ja": "Wikipedia・字幕・ニュース・書籍・ウェブなど複数のコーパスを混合した英語の語頻度（32 万語形）。TSL の 1,250 語中 1,244 語を含み、TOEIC 特有語を一般的な頻度で順位づけするのにこれ1つで足りる。",
+      "attribution": "Word frequency data from wordfreq by Robyn Speer, https://github.com/rspeer/wordfreq (Robyn Speer, 2022, rspeer/wordfreq: v3.0, Zenodo, https://doi.org/10.5281/zenodo.7199437); data licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), code Apache-2.0. Contains SUBTLEX data by Marc Brysbaert et al., OpenSubtitles (http://www.opensubtitles.org/) and Google Books Ngrams data; see NOTICE.md. Unmodified.",
+      "notes_ja": [
+        "**クレジットは必ず「Robyn Speer」の名で行う。** NOTICE.md は、別の名前でクレジットすることを重大なライセンス違反とし、その場合は利用・複製・再配布の許可がないと明記している。",
+        "作者は、帰属表示を落とした CSV への書き出しはライセンスに沿わないとしている。データは改変せずこの形のまま置き、ビルド時に読み込む。",
+        "形式は gzip した msgpack（`cBpack`）。ヘッダに続く 800 個のバケツのうち i 番目の語は頻度 10^(-i/100)（Zipf 値 = 9 − i/100）。Python なら `pip install wordfreq`（Apache-2.0）でそのまま読める。",
+        "見出し語化も品詞もない（活用形は別々の項目）。2021 年までのテキストのスナップショットで、今後は更新されない。",
+        "SUBTLEX は作者が個別に許諾を得て含めているもの。SUBTLEX-US を単体で再配布することはできない。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/rspeer/wordfreq/912caf64b657478d1dff1138efdc078947d54bb1/wordfreq/data/large_en.msgpack.gz",
+          "path": "large_en.msgpack.gz",
+          "note": "英語 321,180 語形の頻度（Zipf 1.0 以上）",
+          "sha256": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+          "bytes": 1494836
+        },
+        {
+          "url": "https://raw.githubusercontent.com/rspeer/wordfreq/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md",
+          "path": "NOTICE.md",
+          "note": "必須の帰属表示と元コーパスのクレジット",
+          "license": "Apache-2.0",
+          "sha256": "d9b104dafe63886af55e7cea7484824e32e12d4e1f57f319923dd643b36d6b15",
+          "bytes": 2891
+        }
+      ]
+    },
+    {
+      "id": "octanove-c1c2",
+      "category": "level",
+      "tier": "B",
+      "role": "supplement",
+      "title": "Octanove Vocabulary Profile C1/C2 (ver 1.0)",
+      "authors": "Octanove Labs",
+      "homepage": "https://github.com/openlanguageprofiles/olp-en-cefrj",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0",
+      "copyright": "Octanove Labs",
+      "license_evidence": {
+        "quote": "The Octanove Vocabulary Profile for C1/C2 levels can be used under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).",
+        "url": "https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/d4e45b75b38f27b30dfc5c44d8c571aec7e7092f/README.md"
+      },
+      "summary_ja": "CEFR-J（A1–B2）を補う C1・C2 レベルの語彙 2,136 項目（見出し語×品詞）。invoice・itinerary・refurbish（C1）、consignment（C2）など、CEFR-J に無い TOEIC 語の一部にレベルを与えられる。",
+      "attribution": "Octanove Vocabulary Profile C1/C2 (ver 1.0), created by Octanove Labs, from Open Language Profiles, https://github.com/openlanguageprofiles/olp-en-cefrj (commit d4e45b7), licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Unmodified.",
+      "notes_ja": [
+        "TSL の見出し語のうち収録されているのは 85 語だけ。作成方法は文書化されていない。",
+        "品詞が空の行が1つ、`vern` という誤記が1つある。CEFR-J と同じ見出し語×品詞を C レベルで再掲している項目が 98 ある（語義別）。",
+        "同じ README に CEFR-J の利用条件も書かれている。CEFR-J 本体は条件が異なるので別に扱う（`cefr-j`）。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/d4e45b75b38f27b30dfc5c44d8c571aec7e7092f/octanove-vocabulary-profile-c1c2-1.0.csv",
+          "path": "octanove-vocabulary-profile-c1c2-1.0.csv",
+          "note": "headword, pos, CEFR, notes。2,136 行",
+          "sha256": "18c33a407f2f89f7b8de9671c6d45fe3ea0bce45e7d2d7dcaab48d73e0f7b380",
+          "bytes": 46462
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/d4e45b75b38f27b30dfc5c44d8c571aec7e7092f/README.md",
+          "path": "README.md",
+          "note": "ライセンスの記載（Open Language Profiles の README）",
+          "sha256": "8b69f7366fa3c7be328cb9ba02ceb7b3725697f36125bb75b85131d664b5e359",
+          "bytes": 1956
+        }
+      ]
+    },
+    {
+      "id": "word-complexity-lexicon",
+      "category": "level",
+      "tier": "A",
+      "role": "supplement",
+      "title": "Word-Complexity Lexicon",
+      "authors": "Mounica Maddela, Wei Xu",
+      "homepage": "https://github.com/mounicam/lexical_simplification",
+      "license": "MIT",
+      "license_name": "MIT",
+      "copyright": "2024 Mounica Maddela",
+      "license_evidence": {
+        "quote": "MIT License\n\nCopyright (c) 2024 Mounica Maddela\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction",
+        "url": "https://raw.githubusercontent.com/mounicam/lexical_simplification/85788879c1a234e8cdf11b9425f3e65d8e3fe43e/LICENSE"
+      },
+      "summary_ja": "頻出 15,180 語について、人が付けた難しさの評定（1〜6 の平均値）。TSL の 77.4% を含むので、CEFR のリストに無い語の難易度の目安になる。",
+      "attribution": "Word-Complexity Lexicon from Maddela, M. & Xu, W. (2018), \"A Word-Complexity Lexicon and A Neural Readability Ranking Model for Lexical Simplification\", EMNLP 2018. https://github.com/mounicam/lexical_simplification. MIT License, Copyright (c) 2024 Mounica Maddela. Unmodified.",
+      "notes_ja": [
+        "評定者は英語が流暢な非母語話者 11 人（1語あたり 5–7 人、一致度 0.64）。",
+        "見出しは語形で、大文字小文字が混在し（`Vendor`, `Quarterly`）、固有名詞も多い。小文字化して引く。品詞はない。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/mounicam/lexical_simplification/85788879c1a234e8cdf11b9425f3e65d8e3fe43e/word_complexity_lexicon/lexicon.tsv",
+          "path": "lexicon.tsv",
+          "note": "語と平均評定。15,180 行",
+          "sha256": "7ad33674ec8ca2e8b594b02435c921fafa072d6b4cd14de0238fa2ca90212a83",
+          "bytes": 214476
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mounicam/lexical_simplification/85788879c1a234e8cdf11b9425f3e65d8e3fe43e/word_complexity_lexicon/README.txt",
+          "path": "README.txt",
+          "note": "形式の説明",
+          "sha256": "d471f4a421f3dcf4ae30a664a1116c4944587a60c696bea00c7aebeb9aeeca0b",
+          "bytes": 641
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mounicam/lexical_simplification/85788879c1a234e8cdf11b9425f3e65d8e3fe43e/LICENSE",
+          "path": "LICENSE",
+          "note": "MIT ライセンス（データと一緒に配布する）",
+          "sha256": "4129878669d8a3ecaa387e690f396f95ed7ec38df59939ed320828fc4ce788db",
+          "bytes": 1072
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mounicam/lexical_simplification/85788879c1a234e8cdf11b9425f3e65d8e3fe43e/word_complexity_lexicon/lexicon_annotations.tsv",
+          "path": "lexicon_annotations.tsv",
+          "note": "評定者ごとの値",
+          "on_demand": true,
+          "sha256": "c40eaa01cc767fe0194d393bf755bafc8fa64e84e8fd5370951c21f459328e5c",
+          "bytes": 523850
+        }
+      ]
+    },
+    {
+      "id": "cefr-j",
+      "category": "level",
+      "tier": "C",
+      "role": "supplement",
+      "title": "CEFR-J Wordlist Version 1.6",
+      "authors": "投野由紀夫（東京外国語大学 投野研究室）",
+      "homepage": "http://www.cefr-j.org/download.html",
+      "license": "LicenseRef-CEFR-J",
+      "license_name": "独自の利用条件（引用を条件に研究・教育・商用とも無償。改変可）",
+      "copyright": "Tono Laboratory, Tokyo University of Foreign Studies",
+      "license_evidence": {
+        "quote": "なお、本語彙表の著作権は東京外国語大学投野研究室に帰属するが、適切な引用を行っていただければ研究教育および商用においても無償で利用できる。 […] 4)本語彙表を改変して別の語彙表を作ることはかまわないが、必ず本語彙表を適切に引用しなければならない。",
+        "url": "http://www.cefr-j.org/download.html"
+      },
+      "summary_ja": "日本の英語教育向けに作られた CEFR レベルつき語彙表（見出し語×品詞 7,801 項目、A1〜B2）。TSL の 64.8% にレベルを与えられる。和訳はない。",
+      "attribution": "The CEFR-J Wordlist Version 1.6. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from http://www.cefr-j.org/download.html on 24/12/2026. Copyright Tono Laboratory, TUFS; used under the list's own terms (free for research, educational and commercial use with citation).",
+      "notes_ja": [
+        "標準的なオープンライセンスではない。商用利用と派生リストの作成は引用を条件に明示的に認められているが、**ファイルをそのまま再配布してよいとは書かれていない**ため、同梱せず「要取得」にしている。このリポジトリで公開するなら、指定の引用を付けた派生のレベル表（見出し語・品詞・レベル）を独立したディレクトリに置く形にする。",
+        "GPL には取り込めない（独自条件のため）。",
+        "引用の形式は配布ページで指定されている（英語: 「The CEFR-J Wordlist Version 1.6. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from http://www.cefr-j.org/download.html on dd/mm/yyyy.」）。",
+        "英語版ページの条件2の訳は不正確。日本語の原文では、費用が発生するのは研究室に「監修など」を依頼する場合だけ。",
+        "Open Language Profiles が v1.5 を CSV で再配布している（「CEFR-J プロジェクトの厚意により提供」）。使った版に合わせて引用の版番号を変える。",
+        "invoice, shipment, tenant, vendor, payroll など TOEIC のビジネス語には未収録が多い。"
+      ],
+      "files": [
+        {
+          "url": "http://www.cefr-j.org/data/CEFRJ_wordlist_ver1.6.zip",
+          "path": "CEFRJ_wordlist_ver1.6.zip",
+          "note": "公式の v1.6（XLSX、11 シート。README シートに利用条件）",
+          "on_demand": true,
+          "sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+          "bytes": 1089155
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/d4e45b75b38f27b30dfc5c44d8c571aec7e7092f/cefrj-vocabulary-profile-1.5.csv",
+          "path": "cefrj-vocabulary-profile-1.5.csv",
+          "note": "v1.5 の CSV 版（Open Language Profiles、7,799 行）",
+          "on_demand": true,
+          "sha256": "b0dd3c635f1c9a4fdf1490c7e5b7c48e8bbe55b652ad0c9860a95f98e10ae498",
+          "bytes": 233214
+        }
+      ]
+    },
+    {
+      "id": "leech-bnc-frequency",
+      "category": "level",
+      "tier": "C",
+      "role": "supplement",
+      "title": "Word Frequencies in Written and Spoken English（BNC 頻度表）",
+      "authors": "Geoffrey Leech, Paul Rayson, Andrew Wilson（Lancaster University, UCREL）",
+      "homepage": "https://ucrel.lancs.ac.uk/bncfreq/",
+      "license": "CC-BY-SA-2.0-UK",
+      "license_name": "CC BY-SA 2.0 UK: England & Wales",
+      "copyright": "Geoffrey Leech, Paul Rayson and Andrew Wilson",
+      "license_evidence": {
+        "quote": "These lists are licensed under a Creative Commons Attribution-Share Alike 2.0 UK: England & Wales License.",
+        "url": "https://ucrel.lancs.ac.uk/bncfreq/"
+      },
+      "summary_ja": "British National Corpus（1億語）の見出し語×品詞ごとの頻度表。足切りなしの完全版は TSL の 99.1% を含み、各見出し語の主な品詞を決めるのに使える（wordfreq には品詞がない）。",
+      "attribution": "Leech, G., Rayson, P. & Wilson, A. (2001). Word Frequencies in Written and Spoken English: based on the British National Corpus. London: Longman. Frequency lists from https://ucrel.lancs.ac.uk/bncfreq/, licensed under CC BY-SA 2.0 UK: England & Wales (http://creativecommons.org/licenses/by-sa/2.0/uk/).",
+      "notes_ja": [
+        "CC BY-SA 2.0 UK は GPL に取り込めない。使うなら独立したディレクトリに置く。",
+        "頻度は100万語あたりの整数なので、まれな語は粗い（reimbursement = 2）。1990 年代の英国英語で、e-book・smartphone・webpage などはない。",
+        "文字コードは ISO-8859-1。"
+      ],
+      "files": [
+        {
+          "url": "https://ucrel.lancs.ac.uk/bncfreq/lists/1_1_all_fullalpha.zip",
+          "path": "1_1_all_fullalpha.zip",
+          "note": "足切りなしの完全版（見出し語, 品詞, 異形, 頻度, 範囲, 分散）",
+          "on_demand": true,
+          "sha256": "5eb14915b7b4407cf9f46b5a80f077b98e1c934c686ca339a59086d35cd54466",
+          "bytes": 4444908
+        },
+        {
+          "url": "https://ucrel.lancs.ac.uk/bncfreq/lists/1_1_all_alpha.txt",
+          "path": "1_1_all_alpha.txt",
+          "note": "書籍掲載分（100万語あたり 10 以上の 6,667 見出し語）",
+          "on_demand": true,
+          "sha256": "f62360d5d6dfff121c24340e41092cc8d1d64b6d07c17d28d482020d5ac6b85b",
+          "bytes": 446682
+        },
+        {
+          "url": "https://ucrel.lancs.ac.uk/bncfreq/lists/1_1_key.txt",
+          "path": "1_1_key.txt",
+          "note": "列の説明",
+          "on_demand": true,
+          "sha256": "e2d1c3e9f115ca814ba31df4647d3e3c73069c68e7a1f0b3bb54c0a609cd8d54",
+          "bytes": 436
+        },
+        {
+          "url": "https://ucrel.lancs.ac.uk/bncfreq/lists/lemmalist.txt",
+          "path": "lemmalist.txt",
+          "note": "記号（:, @, %）の説明",
+          "on_demand": true,
+          "sha256": "83be55f383ea4d9d9698d07c3f4ea4068663397140ce32b0618df3e8f2455785",
+          "bytes": 814
+        }
+      ]
+    },
+    {
+      "id": "nation-bnc-coca",
+      "category": "level",
+      "tier": "B",
+      "role": "supplement",
+      "title": "BNC/COCA word family lists（Paul Nation）",
+      "authors": "I.S.P. Nation（Victoria University of Wellington）",
+      "homepage": "https://www.wgtn.ac.nz/lals/resources/paul-nations-resources",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "CC BY-SA 4.0（配布ページの記載。ファイル内に表示なし）",
+      "copyright": "I.S.P. Nation",
+      "license_evidence": {
+        "quote": "These resources may be used under the terms of the Creative Commons Attribution-ShareAlike 4.0 license or the GNU General Public License Version 2 or 3, as appropriate to the resource.",
+        "url": "https://www.wgtn.ac.nz/lals/resources/paul-nations-resources"
+      },
+      "summary_ja": "英語の語族（word family）を頻度順に 1,000 語族ずつ 25 段階に分けたリスト（25,000 見出し語・派生形 約 5 万）。TSL の 98.6% がどこかの段階に入るので、難易度の主な物差しになる（invoice は 7k、itinerary は 8k、payroll は 6k）。",
+      "attribution": "Nation, I.S.P. (2017). The BNC/COCA Level 6 word family lists (Version 1.0.0) [Data file]. Victoria University of Wellington, https://www.wgtn.ac.nz/lals/resources/paul-nations-resources. Used under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+      "notes_ja": [
+        "ライセンスの記載は配布ページの親ページにある1文だけで（「資源に応じて CC BY-SA 4.0 または GNU GPL v2 / v3」）、zip や PDF の中には何も書かれていない。記載のあるページの日付入りの控えを残しておく。確実を期すなら配布元に確認する。",
+        "リスト 3–25 の並びは、Mark Davies 氏から提供された COCA / BNC の順位（COCA 自体は非公開の有償データ）を使って決められている。頻度の値は含まれない。",
+        "**zip には実行ファイル（`Range32H.exe`）が入っている。** リポジトリに入れるなら `basewrd*.txt` だけを取り出す。",
+        "配布サイトは Cloudflare の保護があり、スクリプトからの取得は拒否されることが多い（ブラウザで取得する）。このため今回はハッシュ値を記録できていない。"
+      ],
+      "files": [
+        {
+          "url": "https://www.wgtn.ac.nz/lals/media/files/2012/october/bnc_coca_25000.zip",
+          "path": "bnc_coca_25000.zip",
+          "note": "v1.0.0: basewrd1–25.txt と 31–34（固有名詞・間投詞・複合語・略語）、Range32H.exe",
+          "on_demand": true,
+          "manual": true,
+          "bytes": 600930
+        }
+      ]
+    },
+    {
+      "id": "cmudict",
+      "category": "pron",
+      "tier": "A",
+      "role": "core",
+      "title": "CMU Pronouncing Dictionary（CMUdict）",
+      "authors": "Carnegie Mellon University",
+      "homepage": "https://github.com/cmusphinx/cmudict",
+      "license": "BSD-2-Clause",
+      "license_name": "BSD 2条項型",
+      "copyright": "1993-2015 Carnegie Mellon University",
+      "license_evidence": {
+        "quote": "Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: 1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer. The contents of this file are deemed to be source code.",
+        "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/LICENSE"
+      },
+      "summary_ja": "北米英語の発音辞書（13.5 万行、ARPAbet 表記・強勢つき）。NGSL の 100%、TSL の 99.0%、BSL の 99.7% の見出し語と、その活用形の 9 割前後を収録。米国式発音（IPA）の主な供給源。",
+      "attribution": "The CMU Pronouncing Dictionary, Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved. https://github.com/cmusphinx/cmudict (commit 7479086) — BSD-2-Clause-style licence (see LICENSE in this directory, reproduced with its disclaimer). Unmodified.",
+      "notes_ja": [
+        "再配布するときは `LICENSE`（著作権表示・条件・免責）を必ず一緒に置く。",
+        "ARPAbet を学習者向けの IPA に直すには対応表が要る（`cmudict.phones` が音素の一覧）。既製の変換 `open-dict-data/ipa-dict` の en_US は学習者向け辞書と記号が違い（すべての l が ɫ など）、CMU の表示も欠いているので、自前の対応表で変換するのがよい。",
+        "米国式のみ。英国式は `britfone` と英語版ウィクショナリー（`enwiktionary`）で補う。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict",
+          "path": "cmudict.dict",
+          "note": "発音辞書本体。135,166 行、ASCII",
+          "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+          "bytes": 3618488
+        },
+        {
+          "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/LICENSE",
+          "path": "LICENSE",
+          "note": "ライセンス（辞書と一緒に配布する）",
+          "sha256": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a",
+          "bytes": 1754
+        },
+        {
+          "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/README",
+          "path": "README",
+          "note": "由来と謝辞の依頼",
+          "sha256": "00c34e7564f1f6a68de02e12c123d801471da92bc3091f7d89b605f238bf8554",
+          "bytes": 1412
+        },
+        {
+          "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.phones",
+          "path": "cmudict.phones",
+          "note": "音素の一覧と分類",
+          "sha256": "ffb588a5e55684723582c7256e1d2f9fadb130011392d9e59237c76e34c2cfd6",
+          "bytes": 382
+        },
+        {
+          "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.symbols",
+          "path": "cmudict.symbols",
+          "note": "強勢つき記号の一覧",
+          "sha256": "408ccaae803641c6d7b626b6299949320c2dbca96b2220fd3fb17887b023b027",
+          "bytes": 281
+        }
+      ]
+    },
+    {
+      "id": "britfone",
+      "category": "pron",
+      "tier": "A",
+      "role": "supplement",
+      "title": "Britfone 3.0.1（英国式発音辞書）",
+      "authors": "Jose Llarena",
+      "homepage": "https://github.com/JoseLlarena/Britfone",
+      "license": "MIT",
+      "license_name": "MIT",
+      "copyright": "2017 Jose Llarena",
+      "license_evidence": {
+        "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction",
+        "url": "https://raw.githubusercontent.com/JoseLlarena/Britfone/1062be14adc96c358f2087ac5449d72130c7a6f4/LICENSE.txt"
+      },
+      "summary_ja": "英国式（RP）発音の IPA 辞書（16,204 行）。手作業で整えられた公開の RP リストとしてはほぼ唯一のもの。NGSL の 99.7% を含むが、TSL は 80.6%、BSL は 83.7% にとどまる。",
+      "attribution": "Britfone 3.0.1, Copyright (c) 2017 Jose Llarena, MIT License, https://github.com/JoseLlarena/Britfone (commit 1062be1). Initial transcriptions derived from the CMU Pronouncing Dictionary, Copyright (C) 1993-2015 Carnegie Mellon University (BSD-style licence; see sources/cmudict/LICENSE). Unmodified.",
+      "notes_ja": [
+        "CMUdict を出発点に英国式へ直したもの。CMUdict の表示がリポジトリに無いので、使うときは CMUdict のライセンスも併せて示す。",
+        "README によれば、英国式の確認にウィクショナリー・ウィキペディアのほか市販辞書（Collins, Oxford, Cambridge, Macmillan）を参照している。個々の発音は事実だが、来歴が完全に単純とは言えない。",
+        "誤りがある（VASE /vɑːs/、REFERRAL、DONATE と MAGAZINE の強勢が米国式）。TSL の語には未収録が多い（attendant, cashier, sweater など）。英語版ウィクショナリーの RP 表記を第一候補にし、これは第二候補として使う。",
+        "記号は厳密な IPA（ɹ, ɐ, ɛ）。学習者向け辞書の表記に合わせるなら変換が要る。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/JoseLlarena/Britfone/1062be14adc96c358f2087ac5449d72130c7a6f4/britfone.main.3.0.1.csv",
+          "path": "britfone.main.3.0.1.csv",
+          "note": "`WORD, 音素列`。16,204 行、UTF-8",
+          "sha256": "59f197e98520856d1cc88e380beb54e4314d8712efc4d588b6778819c502d920",
+          "bytes": 433285
+        },
+        {
+          "url": "https://raw.githubusercontent.com/JoseLlarena/Britfone/1062be14adc96c358f2087ac5449d72130c7a6f4/LICENSE.txt",
+          "path": "LICENSE.txt",
+          "note": "MIT ライセンス",
+          "sha256": "ec93e71cd6fcdced20da7a0137bdfc1ff5fd8ea420d1fab332f95804668f9c49",
+          "bytes": 1081
+        },
+        {
+          "url": "https://raw.githubusercontent.com/JoseLlarena/Britfone/1062be14adc96c358f2087ac5449d72130c7a6f4/README.md",
+          "path": "README.md",
+          "note": "形式・記号・出典の説明",
+          "sha256": "7e9f31d6531579e049c98d757dd2f361bb54082a2990426d2133682c355db831",
+          "bytes": 5872
+        }
+      ]
+    },
+    {
+      "id": "agid-varcon",
+      "category": "morph",
+      "tier": "A",
+      "role": "supplement",
+      "title": "AGID（活用形データベース）と VarCon（英米の綴り対応）",
+      "authors": "Kevin Atkinson; Benjamin Titze（VarCon の豪州データ）",
+      "homepage": "http://wordlist.aspell.net/",
+      "license": "LicenseRef-Atkinson-wordlist",
+      "license_name": "寛容な通知型ライセンス（MIT / HPND 相当）",
+      "copyright": "2000-2016 Kevin Atkinson (AGID); 2000-2020 Kevin Atkinson and Benjamin Titze (VarCon)",
+      "license_evidence": {
+        "quote": "Permission to use, copy, modify, distribute and sell this database, the associated scripts, the output created from the scripts and its documentation for any purpose is hereby granted without fee, provided that the above copyright notice appears in all copies and that both that copyright notice and this permission notice appear in supporting documentation.",
+        "url": "https://raw.githubusercontent.com/en-wl/wordlist/7e41e52afd0a6f28e5c93faa504d123da7635db3/agid/README"
+      },
+      "summary_ja": "AGID は英語 10.4 万語の活用形の表（`word V|N|A: 過去 | 過去分詞 | -ing | -s`）、VarCon は米・英・加・豪の綴りの対応表（3.2 万行）。文中の語形を見出し語へ戻す処理（網羅率の計算）と、綴りの正規化に使う。",
+      "attribution": "AGID 2016.01.19, Copyright 2000-2016 by Kevin Atkinson; VarCon 2020.12.07, Copyright 2000-2020 by Kevin Atkinson and Benjamin Titze (Ispell lists Copyright 1993 Geoff Kuenning); http://wordlist.aspell.net/. Includes material from WordNet 1.6, Copyright 1997 Princeton University, and the UK Advanced Cryptics Dictionary, Copyright (c) J Ross Beresford 1993-1999. Notices reproduced in the README files. Unmodified.",
+      "notes_ja": [
+        "2つの README を必ず一緒に配布する。Atkinson・Titze・Kuenning（Ispell）・WordNet 1.6・UKACD の表示がそこに入っている。VarCon の Ispell 由来部分には「改変したら明示する」条件がある。",
+        "AGID は機械生成なので、ありそうにない形（localed, womaned, gratefuller）も含む。不確かさの記号（? ~ < !）を見て絞り込む。手で確認された `12dicts` の `2of12id.txt` を先に使い、AGID はリスト外の語の予備にするのがよい。",
+        "NGSL の教材向け語形ファイルの抜け（win: won、life: lives、tear: torn など約 15 件）は AGID との照合で見つかった。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/en-wl/wordlist/7e41e52afd0a6f28e5c93faa504d123da7635db3/agid/infl.txt",
+          "path": "agid/infl.txt",
+          "note": "活用形の表。112,505 行、ASCII",
+          "sha256": "df0c8f6edd4193d823abfad9e4ff6f42b4526211516649e1c73d4533aef749fa",
+          "bytes": 3374491
+        },
+        {
+          "url": "https://raw.githubusercontent.com/en-wl/wordlist/7e41e52afd0a6f28e5c93faa504d123da7635db3/agid/README",
+          "path": "agid/README",
+          "note": "形式・ライセンス・出典の表示",
+          "sha256": "57cadafd8f11481454a5e269a04ffde7951cc72845643613ca4235a84b10db32",
+          "bytes": 15484
+        },
+        {
+          "url": "https://raw.githubusercontent.com/en-wl/wordlist/7e41e52afd0a6f28e5c93faa504d123da7635db3/varcon/varcon.txt",
+          "path": "varcon/varcon.txt",
+          "note": "綴りの対応表。32,523 行",
+          "sha256": "75af63da46ec12d7eb14b9f1ba8d3898d484dd6872755b73c921b215875a3629",
+          "bytes": 846263
+        },
+        {
+          "url": "https://raw.githubusercontent.com/en-wl/wordlist/7e41e52afd0a6f28e5c93faa504d123da7635db3/varcon/README",
+          "path": "varcon/README",
+          "note": "形式・ライセンス（Atkinson, Titze, Kuenning の表示）",
+          "sha256": "9aace7c213e4f3080bb1b47d343a52b00d4fe830534f3beca149dedf4b64c2e6",
+          "bytes": 22718
+        }
+      ]
+    },
+    {
+      "id": "12dicts",
+      "category": "morph",
+      "tier": "A",
+      "role": "supplement",
+      "title": "12dicts 6.0.2（Alan Beale）",
+      "authors": "Alan Beale",
+      "homepage": "http://wordlist.aspell.net/12dicts/",
+      "license": "LicenseRef-12dicts-PublicDomain",
+      "license_name": "パブリックドメイン（編者による提供。謝辞を希望）",
+      "copyright": "Alan Beale (released to the public domain)",
+      "license_evidence": {
+        "quote": "The 12dicts lists were compiled by Alan Beale. I explicitly release them to the public domain, but request acknowledgment of their use. (Actually, the dependency of the 2of12inf list and the 2+2+3 lists on AGID prevents their release into the public domain. However, I do not impose any additional requirements on their use beyond those imposed by AGID and its sources, as described in agid.txt.)",
+        "url": "http://wordlist.aspell.net/12dicts-readme/"
+      },
+      "summary_ja": "12 種類の辞書の見出し語を突き合わせて作った、手で確認された語のリスト集。同梱の `2of12id.txt` は品詞つきの活用形表（4.0 万見出し語）で、NGSL 公式の語形ファイルにある不規則変化の抜け 14 件中 12 件を補える。",
+      "attribution": "12dicts 6.0.2 word lists compiled by Alan Beale and released to the public domain (2of12inf and the 2+2+3 lists under the AGID terms of Kevin Atkinson); http://wordlist.aspell.net/12dicts/. Acknowledgment given at the author's request. Unmodified.",
+      "notes_ja": [
+        "同梱しているのは SCOWL の保守者のリポジトリにある `alt12dicts/2of12id.txt` と README（README に「Alan Beale が明示的にパブリックドメインに置いた」とある）。",
+        "公式の zip（要取得）には次のリストも入っている。`2+2+3lem.txt`（見出し語と語族。AGID の条件）は使える。`2+2+3frq.txt` / `2+2+3cmn.txt` は市販の頻度データベース（COCA 由来）に基づく順序なので使わない。`2of5core.txt` は学習者用辞典5種の「重要語」の印を集計したもので、使わない。",
+        "`6phrase.txt`（複合表現 22,227 件、うち句動詞 4,125 件）は、学習者用辞典6種の見出しにある句を集めたもの。検証では「6種の和集合であり特定の出版社の選択を再現しないので残るリスクは小さい」という評価と、「出版社の句見出しの再利用なので外すべき」という評価に分かれた。句動詞の候補の突き合わせに使う程度にとどめるのが無難。",
+        "SourceForge の配布は、ブラウザ型の User-Agent には確認ページを返す（取得スクリプトは curl 型の User-Agent を送る）。"
+      ],
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/en-wl/wordlist/7e41e52afd0a6f28e5c93faa504d123da7635db3/alt12dicts/2of12id.txt",
+          "path": "2of12id.txt",
+          "note": "`語 品詞: 活用形`。47,082 行、パブリックドメイン",
+          "sha256": "3e433be47fa0fbb79acd785a65e49b9ebbe9521a2da0bd1631f89658c5a99421",
+          "bytes": 1111965
+        },
+        {
+          "url": "https://raw.githubusercontent.com/en-wl/wordlist/7e41e52afd0a6f28e5c93faa504d123da7635db3/alt12dicts/README",
+          "path": "README",
+          "note": "alt12dicts の説明とパブリックドメインの記載",
+          "sha256": "f42b3faa6b357234f5c74c8a22c752112efa2b4408fb3d3c50b055922277d11a",
+          "bytes": 9216
+        },
+        {
+          "url": "https://downloads.sourceforge.net/project/wordlist/12Dicts/6.0/12dicts-6.0.2.zip",
+          "path": "12dicts-6.0.2.zip",
+          "note": "公式アーカイブ（2+2+3lem.txt, 2of12inf.txt, agid.txt, ReadMe.html, 6phrase.txt ほか）",
+          "on_demand": true,
+          "ua": "curl",
+          "sha256": "64ac1d35acb66b550c7ebc56e080b62e0bad8f5984d72059dc2e05ac48780e52",
+          "bytes": 1992138
+        }
+      ]
+    },
+    {
+      "id": "open-english-wordnet",
+      "category": "thesaurus",
+      "tier": "A",
+      "role": "core",
+      "title": "Open English WordNet 2026",
+      "authors": "The Open English WordNet Team; Princeton University（WordNet 3.1）",
+      "homepage": "https://en-word.net/",
+      "license": "CC-BY-4.0 AND WordNet",
+      "license_name": "CC BY 4.0 ＋ WordNet ライセンス",
+      "copyright": "2019-present The Open English WordNet Team; 2011 Princeton University",
+      "license_evidence": {
+        "quote": "This resource is derived from Princeton WordNet under the WordNet License and further developed under the Creative Commons Attribution 4.0 International License. You may share and adapt this resource providing attribution is given to both Princeton WordNet and the Open English Wordnet team.",
+        "url": "https://raw.githubusercontent.com/globalwordnet/english-wordnet/31eff7383c1e4e23e795047ee6ffa5299cc21155/LICENSE.md"
+      },
+      "summary_ja": "Princeton WordNet 3.1 を引き継いで保守されている英語の語彙ネットワーク（13.6 万項目）。類義語・反意語・派生関係（語族）・定義・例文を含み、TSL の見出し語の 98.6% に項目がある（類義語あり 82.5%、派生関係あり 64.8%、反意語あり 17.4%）。関連語の注記づくりに使う。",
+      "attribution": "Open English Wordnet 2026, Copyright (c) 2019-present The Open English WordNet Team, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://en-word.net/ — derived from Princeton WordNet 3.1, Copyright 2011 by Princeton University (WordNet License). Pronunciation values originate from English Wiktionary (CC BY-SA 4.0).",
+      "notes_ja": [
+        "Princeton WordNet と Open English WordNet の両方への帰属表示が必要。`LICENSE.md` と `WNDB_License.txt` を一緒に配布する。",
+        "**発音（Pronunciation）の値は CC BY として再利用しない。** 英語版ウィクショナリー（当時 CC BY-SA 3.0）から取り込まれたもので、その部分は CC BY-SA 4.0 のウィクショナリー由来データとして扱うか、落とす。",
+        "語義が細かいので、類義語を学習者に見せるには語義の選別が要る。",
+        "日本語 WordNet と結合するのは Princeton WordNet 3.0 のほう（`wnja` の項の `WNdb-3.0.tar.gz`）。"
+      ],
+      "files": [
+        {
+          "url": "https://en-word.net/static/english-wordnet-2026.xml.gz",
+          "path": "english-wordnet-2026.xml.gz",
+          "note": "2026 年版（GWN-LMF XML）",
+          "on_demand": true,
+          "sha256": "4be64823834af267cb311995bcd46fca7a64f1c7d5b5f21c3fd747f78b861c5c",
+          "bytes": 11306835
+        },
+        {
+          "url": "https://raw.githubusercontent.com/globalwordnet/english-wordnet/31eff7383c1e4e23e795047ee6ffa5299cc21155/LICENSE.md",
+          "path": "LICENSE.md",
+          "note": "ライセンスの記載と CC BY 4.0 の条文",
+          "on_demand": true,
+          "sha256": "672cc8b5663e8dc74c4b07a9dcf477193853575b119908fd3dc0aeeb60a9dbbb",
+          "bytes": 19863
+        },
+        {
+          "url": "https://raw.githubusercontent.com/globalwordnet/english-wordnet/31eff7383c1e4e23e795047ee6ffa5299cc21155/WNDB_License.txt",
+          "path": "WNDB_License.txt",
+          "note": "Princeton WordNet 3.1 の表示",
+          "on_demand": true,
+          "sha256": "88104f5168235f4d74eda694e9970a30554fa517acfc2b223cc213436c0375c7",
+          "bytes": 1740
+        }
+      ]
+    }
+  ]
+}
